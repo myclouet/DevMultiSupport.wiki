@@ -43,7 +43,6 @@
 |Maquettes                               |  principale  | Mathias-Johann |            |          |           |
 |Arborescence de navigation              |  principale  | Thierry-Yvan / JC-Hervé           |            |          |           |
 |Documentation scènes (diagramme d'activités/scénario)|principale  |  Paula et Dhareshsaw    |            |          |           |
-|Coordination des sous-tâches|  principale  |Johann-Anabelle            |            |          |           |
 
 | Gestion des combats                    | Importance   | Attribution |Temps prévu | État     | Temps réel|
 | --------                               | --------     | --------    | --------   | -------- | --------  |
