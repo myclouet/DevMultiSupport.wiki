@@ -1,5 +1,0 @@
-Personnage
-
-Objet
-
-Arme
