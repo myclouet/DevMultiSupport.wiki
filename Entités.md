@@ -14,11 +14,11 @@
 | - endurance: number |
 | - sesObjets: Objet[ ] |
 | - sesArmes: Arme[ ] |
-| + getForce( ) |
-| + getChance( ) |
-| + getEndurance( ) |
-| + getObjets( ) |
-| + getArmes( ) |
+| + getForce( ): number |
+| + getChance( ): number |
+| + getEndurance( ): number |
+| + getObjets( ): Object[ ] |
+| + getArmes( ): Arme[ ] |
 | + setForce(valeur) |
 | + setChance(valeur) |
 | + setEndurance(valeur) |
