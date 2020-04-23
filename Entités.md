@@ -27,7 +27,7 @@
 | + addArme(arme) |
 | + utiliserObjet(objet) |
 | + combattre( ) |
-| + utiliserArme(arme) |
+| + equiper(arme) |
 
 | Personnage extends Protagoniste |
 |---|
@@ -37,6 +37,7 @@
 |---|
 | - id: string |
 | - description: string |
+| - icon: string |
 
 | Arme |
 |---|
