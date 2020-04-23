@@ -1,33 +1,37 @@
-| Joueur |
-|---|
-| - nom: string |
-| + choisir(scene) |
-| + gagner( ) |
-| + perdre( ) |
-
-| Personnage |
+| abstract class Protagoniste |
 |---|
 | - id: string |
 | - nom: string |
 | - force: number |
 | - chance: number |
 | - endurance: number |
+| + mourir( ) |
+
+| Heros extends Protagoniste |
+|---|
 | - sesObjets: Objet[ ] |
 | - sesArmes: Arme[ ] |
+| + choisir(scene) |
+| + gagner( ) |
+| + perdre( ) |
+| + lancerDe( ) |
 | + getForce( ): number |
 | + getChance( ): number |
 | + getEndurance( ): number |
-| + getObjets( ): Object[ ] |
-| + getArmes( ): Arme[ ] |
 | + setForce(valeur) |
 | + setChance(valeur) |
 | + setEndurance(valeur) |
+| + getObjets( ): Object[ ] |
+| + getArmes( ): Arme[ ] |
 | + addObjet(Objet) |
 | + addArme(arme) |
 | + utiliserObjet(objet) |
 | + combattre( ) |
 | + utiliserArme(arme) |
-| + mourir( ) |
+
+| Personnage extends Protagoniste |
+|---|
+| |
 
 | Objet |
 |---|
