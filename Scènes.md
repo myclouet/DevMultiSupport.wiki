@@ -1,3 +1,7 @@
+### tâche gérée par: 
++ Paula
++ Dareshsaw
+---
 ### Listes des scènes du jeu
 
 Le scénario est réalisé via twinery : [twinery](http://twinery.org/2/#!/stories) + 
