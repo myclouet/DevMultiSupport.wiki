@@ -10,7 +10,6 @@
 | Heros extends Protagoniste |
 |---|
 | - sesObjets: Objet[ ] |
-| - sesArmes: Arme[ ] |
 | + choisir(scene) |
 | + gagner( ) |
 | + perdre( ) |
@@ -22,12 +21,11 @@
 | + setChance(valeur) |
 | + setEndurance(valeur) |
 | + getObjets( ): Object[ ] |
-| + getArmes( ): Arme[ ] |
 | + addObjet(Objet) |
-| + addArme(arme) |
 | + utiliserObjet(objet) |
 | + combattre( ) |
-| + equiper(arme) |
+| + supprimerObjet(Objet) |
+
 
 | Personnage extends Protagoniste |
 |---|
@@ -39,10 +37,10 @@
 | - description: string |
 | - icon: string |
 
-| Arme |
-|---|
-| - id: string |
-| - description: string |
+**| Arme |
+**|---|
+**| - id: string |
+**| - description: string |
 
 | Scene |
 |---|
@@ -50,3 +48,5 @@
 | - nom: string |
 | - description: string |
 | - scenesSuivantes: Scene[ ] |
+| - protagoniste: Protagoniste |
+| - objet: Objet |
