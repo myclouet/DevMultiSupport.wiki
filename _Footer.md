@@ -3,3 +3,4 @@
 [Kanban board](https://github.com/myclouet/DevMultiSupport/projects/1)
 
 [Storyboard](http://twinery.org/2/#!/stories) (+ fichier html)
+Si les objets sont liés aux personnages  se rapprocher des créateurs d’objets ?
