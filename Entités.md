@@ -1,3 +1,7 @@
+### tâche gérée par: 
++ Mathias
++ Johann
+---
 | abstract class Protagoniste |
 |---|
 | - id: string |
