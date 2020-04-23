@@ -50,3 +50,4 @@
 | - scenesSuivantes: Scene[ ] |
 | - protagoniste: Protagoniste |
 | - objet: Objet |
+| - déjaVisité: Booléen |
