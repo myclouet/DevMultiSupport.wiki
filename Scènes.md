@@ -1,5 +1,7 @@
 ### Listes des scènes du jeu
 
+Le scénario est réalisé via twinery : [twinery](http://twinery.org/2/#!/stories)
+
 | N° | Nom | Description | Combat | Bonus | Scène(s) suivante(s) |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Exemple | Rencontre avec Yvan le vers blanc | Non | 2 points d'endurance | 2, 5 |
