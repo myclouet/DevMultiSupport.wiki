@@ -1,4 +1,4 @@
-### tâches gérée par: 
+### tâche gérée par: 
 + Vanessa
 + Boris
 ---
