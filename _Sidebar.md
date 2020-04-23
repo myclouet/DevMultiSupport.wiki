@@ -4,7 +4,7 @@
 	* [Questions/Réponses](https://github.com/myclouet/DevMultiSupport/wiki/Questions---Réponses)
 	* [Compte rendus](https://github.com/myclouet/DevMultiSupport/wiki/CR-suivi-projet)
   * [CONCEPTION](https://github.com/myclouet/DevMultiSupport/wiki/Conception)
-	* [Tâches](https://github.com/myclouet/DevMultiSupport/wiki/Taches)
+	* [Sous-tâches conception](https://github.com/myclouet/DevMultiSupport/wiki/Sous-tâches-conception)
 		* [Arborescence de navigation](https://github.com/myclouet/DevMultiSupport/wiki/Arborescence-de-navigation)
 		* [Benchmark](https://github.com/myclouet/DevMultiSupport/wiki/Benchmark)
 		* [Cas d'utilisation](https://github.com/myclouet/DevMultiSupport/wiki/Cas-d'utilisation)
