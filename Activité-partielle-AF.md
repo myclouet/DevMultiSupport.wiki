@@ -6,7 +6,7 @@ La dernière colonne vous permet d'indiquer si vous pouvez participer à une cou
 | Anabelle | mercredi | tôt le matin |
 | Boris |  |  |
 | Dhareshsaw |  |  |
-| Elodie |  |  |
+| Elodie | mardi | oui |
 | Hervé |  |  |
 | Jean-Christophe |  |  |
 | Johann | Vendredi | Oui |
