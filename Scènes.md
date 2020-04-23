@@ -1,6 +1,7 @@
 ### Listes des scènes du jeu
 
-Le scénario est réalisé via twinery : [twinery](http://twinery.org/2/#!/stories)
+Le scénario est réalisé via twinery : [twinery](http://twinery.org/2/#!/stories) + 
+[fichier html à importer](https://github.com/myclouet/DevMultiSupport/blob/master/documents/twinery-story.html)
 
 | N° | Nom | Description | Combat | Bonus | Scène(s) suivante(s) |
 | --- | --- | --- | --- | --- | --- |
