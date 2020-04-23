@@ -12,7 +12,7 @@
 		* [Composants Ionic](https://github.com/myclouet/DevMultiSupport/wiki/Composants-Ionic)
 		* [Convention de nommage](https://github.com/myclouet/DevMultiSupport/wiki/Conventions-de-nommage)
 		* [Entités](https://github.com/myclouet/DevMultiSupport/wiki/Entités)
-                * [Gestion de la sauvagerde](https://github.com/myclouet/DevMultiSupport/wiki/Gestion-de-la-sauvegarde)
+		* [Gestion de la sauvegarde](https://github.com/myclouet/DevMultiSupport/wiki/Gestion-de-la-sauvegarde)
 		* [Gestion des risques](https://github.com/myclouet/DevMultiSupport/wiki/Gestion-des-risques)
 		* [Inventaire d'objets](https://github.com/myclouet/DevMultiSupport/wiki/Inventaire-d'objets)
 		* [Maquettes](https://github.com/myclouet/DevMultiSupport/wiki/Maquettes)
