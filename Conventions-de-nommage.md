@@ -9,9 +9,9 @@
 ## Choix du style de codage pour ce projet : **CamelCase**
 Récapitulatif language et  coding style:
 
-C/C++, Java,PHP, JavaScript, typeScript	==> CamelCase 
+- C/C++, Java,PHP, JavaScript, typeScript	==> CamelCase 
 
-langages de script (Ruby, Python)	==> snake_case
+- langages de script (Ruby, Python)	==> snake_case
 
 ---
 ## Comment nommer les attributs dans mes classes 
