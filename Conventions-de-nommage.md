@@ -32,7 +32,7 @@ Si nécessaire on peut créer un « id_ » faisant référence par ex à la clé
 
 ## L'utilisation des préfixes et des suffixes pour les identifiants et les booleans
 
-### Identifiant 
+### - Identifiant 
 Chaque ressource d'une API REST a un identifiant, souvent noté id dans la ressource. Dans les ressources liées on trouve aussi un id ainsi que l'identifiant de la ressource liée. 
 
 Par exemple l'identifiant du payment lié à un refund peut être noté :
@@ -76,7 +76,7 @@ Utilisation intuitive de payment :
 
 `}`
 
-### Les booleans:
+### - Les booleans:
 Les booleans ont souvent des noms qui peuvent porter à confusion avec d'autres attributs du même objet. Trouver des noms qui ne portent jamais à confusion (bon courage !) ou utiliser un préfixe ou un suffixe
 Par exemple un attribut paid. Est-ce qu'il s'agit d'un attribut qui indique que le paiement est payé ou alors de la date à laquelle il a été payé ? 
 solution à ce problème :
