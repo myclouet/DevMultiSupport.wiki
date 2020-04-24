@@ -87,5 +87,5 @@ solution à ce problème :
 
 
 
-### Methodes : 
+## Methodes : 
 getRecipe, setRecipe, addRecipe
