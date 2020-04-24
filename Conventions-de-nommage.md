@@ -32,7 +32,7 @@ Si nécessaire on peut créer un « id_ » faisant référence par ex à la clé
 
 ## L'utilisation des préfixes et des suffixes pour les identifiants et les booleans
 
-### - Identifiant 
+### - Identifiants 
 Chaque ressource d'une API REST a un identifiant, souvent noté id dans la ressource. Dans les ressources liées on trouve aussi un id ainsi que l'identifiant de la ressource liée. 
 
 Par exemple l'identifiant du payment lié à un refund peut être noté :
