@@ -77,7 +77,9 @@ Utilisation intuitive de payment :
 Les booleans ont souvent des noms qui peuvent porter à confusion avec d'autres attributs du même objet. Trouver des noms qui ne portent jamais à confusion (bon courage !) ou utiliser un préfixe ou un suffixe
 Par exemple un attribut paid. Est-ce qu'il s'agit d'un attribut qui indique que le paiement est payé ou alors de la date à laquelle il a été payé ? 
 solution à ce problème :
+
 `payment = payplug.getPayment(id='pay_CD9SCD')`
+
 `payment.is_paid  # c'est payé, pas de doute on sait tout de suite.`
 
 
