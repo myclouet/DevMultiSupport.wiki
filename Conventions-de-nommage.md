@@ -45,4 +45,5 @@ Est-ce qu'il s'agit d'un attribut qui indique que le paiement est payé ou alors
 ---
 
 ## Les méthodes : 
-getRecipe, setRecipe, addRecipe
+On utilise des noms intuitifs comme on a l'habitude de voir sur les exos des profs:
+getRecipe(), setRecipe(), addRecipe(), removeRecipe(), etc.
