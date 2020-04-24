@@ -7,7 +7,7 @@ La dernière colonne vous permet d'indiquer si vous pouvez participer à une cou
 | Boris |  |  |
 | Dhareshsaw |  |  |
 | Elodie | mardi | oui |
-| Hervé |  |  |
+| Hervé | Mardi | oui |
 | Jean-Christophe |  |  |
 | Johann | Vendredi | Oui |
 | Mathias |  |  |
