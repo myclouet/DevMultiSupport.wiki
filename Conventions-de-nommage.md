@@ -2,10 +2,6 @@
 + Elodie
 + Anabelle
 ---
-### tâche gérée par: 
-+ Elodie
-+ Anabelle
----
 # Les conventions de nommage 
 ---
 ### Choix de la langue pour le projet : **anglais**
