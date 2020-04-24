@@ -11,11 +11,11 @@ Chaque langage a son propre coding style, il n'est donc pas possible de respecte
 
 ## récapitulatif language et  coding style:
 
-
-
 C/C++, Java,PHP, JavaScript, typeScript	==> CamelCase 
 
 langages de script (Ruby, Python)	==> snake_case
+
+#Pour ce projet, nous utiliserons le CamelCase
 
 ### Comment nommer les attributs dans mes classes 
 Exemple avec des recettes , ici recipe :
