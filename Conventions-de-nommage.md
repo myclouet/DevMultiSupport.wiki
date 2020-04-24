@@ -2,7 +2,7 @@
 + Elodie
 + Anabelle
 ---
-# Les conventions de nommage:  Coding style 
+# Conventions de nommage et coding style 
 ---
 ## Choix de la langue pour le projet : **anglais**
 ---
@@ -83,7 +83,6 @@ solution à ce problème :
 `payment = payplug.getPayment(id='pay_CD9SCD')`
 
 `payment.is_paid  # c'est payé, pas de doute on le sait tout de suite.`
-
 
 
 
