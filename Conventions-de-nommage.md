@@ -2,8 +2,6 @@
 + Elodie
 + Anabelle
 ---
-# Les conventions de nommage 
----
 ### Choix de la langue pour le projet : **anglais**
 ---
 ### Choix du style de codage pour ce projet : **CamelCase**
