@@ -3,19 +3,20 @@
 + Vanessa
 ---
 ### Les conventions de nommage
-# code style ou le bon nommage des attributs :
+# coding style ou le bon nommage des attributs :
 
 ## Choix de la langue : anglais
 
 Chaque langage a son propre coding style, il n'est donc pas possible de respecter le coding style de tous les langages. 
 
-## récapitulatif language et   coding style:
+## récapitulatif language et  coding style:
 
 
 
 C/C++, Java,PHP, JavaScript, typeScript	==> CamelCase 
 
 langages de script (Ruby, Python)	==> snake_case
+
 ### Comment nommer les attributs dans mes classes 
 Exemple avec des recettes , ici recipe :
 ``
@@ -38,33 +39,33 @@ Le choix entre le payment et payment_id se fait en fonction des capacités de no
 L'utilisation de payment est contre intuitive car on s'attend à avoir un objet payment alors qu'il s'agit juste d'un identifiant.
 Utilisation intuitive de payment_id :
 
-{
-  "id": "re_390312",
-  "object": "refund",
-  "payment_id": "pay_490329",
-  ...
-}
+`{`
+  `"id": "re_390312",`
+  `"object": "refund",`
+  `"payment_id": "pay_490329",`
+  `...`
+`}`
 
 Utilisation intuitive de payment :
 
-{
-  "id": "re_390312",
-  "object": "refund",
-  "payment": {
-      	"id": "pay_490329",
-      	"object": "payment",
-      	"amount": 2200,
-      ...
-  },
-  ...
-}
+`{`
+  `"id": "re_390312",`
+  `"object": "refund",`
+  `"payment": {`
+      	`"id": "pay_490329",`
+      	`"object": "payment",`
+      	`"amount": 2200,`
+      `...`
+  `},`
+  `...`
+`}`
 
 ### Les booleans:
 Les booleans ont souvent des noms qui peuvent porter à confusion avec d'autres attributs du même objet. Trouver des noms qui ne portent jamais à confusion (bon courage !) ou utiliser un préfixe ou un suffixe
 Par exemple un attribut paid. Est-ce qu'il s'agit d'un attribut qui indique que le paiement est payé ou alors de la date à laquelle il a été payé ? 
 solution à ce problème :
-payment = payplug.getPayment(id='pay_CD9SCD')
->>> payment.is_paid  # c'est payé, pas de doute on sait tout de suite.
+`payment = payplug.getPayment(id='pay_CD9SCD')`
+`payment.is_paid  # c'est payé, pas de doute on sait tout de suite.`
 
 
 
