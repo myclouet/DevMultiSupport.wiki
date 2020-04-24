@@ -3,7 +3,7 @@
 + Anabelle
 ---
 ### Les conventions de nommage
-# coding style :
+# Coding style :
 ---
 ## Choix de la langue pour le projet : **anglais**
 ---
