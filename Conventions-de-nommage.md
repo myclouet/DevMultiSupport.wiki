@@ -3,9 +3,9 @@
 + Anabelle
 ---
 ### Les conventions de nommage
-# coding style ou le bon nommage des attributs :
+# coding style :
 ---
-## Choix de la langue pour ce projet : **anglais**
+## Choix de la langue pour le projet : **anglais**
 Chaque langage a son propre coding style, il n'est donc pas possible de respecter le coding style de tous les langages. 
 
 ---
@@ -54,14 +54,23 @@ Utilisation intuitive de payment :
 
 `{`
   `"id": "re_390312",`
+
   `"object": "refund",`
+
   `"payment": {`
+
       	`"id": "pay_490329",`
+
       	`"object": "payment",`
+
       	`"amount": 2200,`
+
       `...`
+
   `},`
+
   `...`
+
 `}`
 
 ### Les booleans:
