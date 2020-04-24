@@ -26,12 +26,14 @@ Par exemple l'identifiant du payment lié à un refund peut être noté :
 Le choix entre le payment et payment_id se fait en fonction des capacités de notre API et des éventuelles bibliothèques qui accèdent notre API. 
 L'utilisation de payment est contre intuitive car on s'attend à avoir un objet payment alors qu'il s'agit juste d'un identifiant.
 Utilisation intuitive de payment_id :
+
 {
   "id": "re_390312",
   "object": "refund",
   "payment_id": "pay_490329",
   ...
 }
+
 Utilisation intuitive de payment :
 {
   "id": "re_390312",
