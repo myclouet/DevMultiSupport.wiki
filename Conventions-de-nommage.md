@@ -29,7 +29,7 @@
 Ex: Nos recettes sont créées par des membres (objet "member" et **id_recipe** est l'attribut qui permettra de faire le lien. 
 
 ---
-## Les booleans
+### Les booleans
 
 >Trouver des noms qui ne portent jamais à confusion (bon courage !).
 >
@@ -42,6 +42,6 @@ Est-ce qu'il s'agit d'un attribut qui indique que le paiement est payé ou alors
 
 ---
 
-## Les méthodes : 
+### Les méthodes : 
 On utilise des noms intuitifs comme on a l'habitude de voir sur les exos des profs:
 getRecipe(), setRecipe(), addRecipe(), removeRecipe(), etc.
