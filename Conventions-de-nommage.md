@@ -6,8 +6,6 @@
 # coding style :
 ---
 ## Choix de la langue pour le projet : **anglais**
-Chaque langage a son propre coding style, il n'est donc pas possible de respecter le coding style de tous les langages. 
-
 ---
 ## Choix du style de codage pour ce projet : **CamelCase**
 Récapitulatif language et  coding style:
