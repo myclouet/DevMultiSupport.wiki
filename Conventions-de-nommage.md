@@ -15,7 +15,7 @@ C/C++, Java,PHP, JavaScript, typeScript	==> CamelCase
 
 langages de script (Ruby, Python)	==> snake_case
 
-#Pour ce projet, nous utiliserons le CamelCase
+**Pour ce projet, nous utiliserons le CamelCase**
 
 ### Comment nommer les attributs dans mes classes 
 Exemple avec des recettes , ici recipe :
