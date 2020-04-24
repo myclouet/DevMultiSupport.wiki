@@ -41,9 +41,13 @@ Utilisation intuitive de payment_id :
 
 `{`
   `"id": "re_390312",`
+
   `"object": "refund",`
+
   `"payment_id": "pay_490329",`
+
   `...`
+
 `}`
 
 Utilisation intuitive de payment :
