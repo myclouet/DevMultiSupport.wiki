@@ -1,5 +1,5 @@
 ### tâche gérée par: 
 + Paula
-+ Dareshsaw
++ Dhareshsaw
 ---
 ### Les composants Ionic
