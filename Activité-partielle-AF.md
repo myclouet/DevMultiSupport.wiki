@@ -15,5 +15,5 @@ La dernière colonne vous permet d'indiquer si vous pouvez participer à une cou
 | Paula |  |  |
 | Raphaël |  |  |
 | Thierry |  |  |
-| Vanessa |  |  |
+| Vanessa |Mardi  | Oui  |
 | Yvan |  |  |
