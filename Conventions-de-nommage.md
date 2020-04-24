@@ -2,8 +2,7 @@
 + Elodie
 + Anabelle
 ---
-### Les conventions de nommage
-# Coding style :
+### Les conventions de nommage:  Coding style 
 ---
 ## Choix de la langue pour le projet : **anglais**
 ---
