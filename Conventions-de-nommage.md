@@ -13,7 +13,7 @@ C/C++, Java,PHP, JavaScript, typeScript	==> CamelCase
 langages de script (Ruby, Python)	==> snake_case
 
 ---
-### Comment nommer les attributs dans mes classes 
+## Comment nommer les attributs dans mes classes 
 Exemple avec des recettes , ici recipe :
 
 Objet : **recipe** (au singulier)
