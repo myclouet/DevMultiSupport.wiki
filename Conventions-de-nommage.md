@@ -37,6 +37,7 @@ Par exemple l'identifiant du payment lié à un refund peut être noté :
  payment, id_payment ou payment_id.
 Le choix entre le payment et payment_id se fait en fonction des capacités de notre API et des éventuelles bibliothèques qui accèdent notre API. 
 L'utilisation de payment est contre intuitive car on s'attend à avoir un objet payment alors qu'il s'agit juste d'un identifiant.
+
 Utilisation intuitive de payment_id :
 
 `{`
