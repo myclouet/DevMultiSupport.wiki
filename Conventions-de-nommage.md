@@ -1,6 +1,6 @@
 ### tâche gérée par: 
 + Elodie
-+ Vanessa
++ Anabelle
 ---
 ### Les conventions de nommage
 # coding style ou le bon nommage des attributs :
