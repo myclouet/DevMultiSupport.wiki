@@ -80,7 +80,7 @@ solution à ce problème :
 
 `payment = payplug.getPayment(id='pay_CD9SCD')`
 
-`payment.is_paid  # c'est payé, pas de doute on sait tout de suite.`
+`payment.is_paid  # c'est payé, pas de doute on le sait tout de suite.`
 
 
 
