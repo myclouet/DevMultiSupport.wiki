@@ -11,8 +11,9 @@ Chaque langage a son propre coding style, il n'est donc pas possible de respecte
 
 Tableau récapitulatif :
 
-language	coding style
+language	                           coding style
 C/C++, Java,PHP, JavaScript, typeScript	==> CamelCase 
+
 langages de script (Ruby, Python)	==> snake_case
 
 
