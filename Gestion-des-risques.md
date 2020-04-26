@@ -1,5 +1,5 @@
 ### tâche gérée par: 
-+ Noémie ?
-+ Raphael ?
++ Noémie 
++ Raphael 
 ---
 ### Description de la gestion des risques
