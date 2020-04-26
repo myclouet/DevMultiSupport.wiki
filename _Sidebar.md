@@ -19,3 +19,5 @@
 		* [Inventaire d'objets](https://github.com/myclouet/DevMultiSupport/wiki/Inventaire-d'objets)
 		* [Maquettes](https://github.com/myclouet/DevMultiSupport/wiki/Maquettes)
 		* [Personnages](https://github.com/myclouet/DevMultiSupport/wiki/Personnages)
+	* [DEVELOPPEMENT](https://github.com/myclouet/DevMultiSupport/wiki/Developpement)
+	* [EVALUATION](https://github.com/myclouet/DevMultiSupport/wiki/Evaluation)
