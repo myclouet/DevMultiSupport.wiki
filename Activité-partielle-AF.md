@@ -16,4 +16,4 @@ La dernière colonne vous permet d'indiquer si vous pouvez participer à une cou
 | Raphaël |  |  |
 | Thierry |  |  |
 | Vanessa |Mardi  | Oui  |
-| Yvan |  |  |
+| Yvan |lundi matin et vendredi après-midi  | oui |
