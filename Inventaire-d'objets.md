@@ -28,7 +28,7 @@ Les objets dans l’inventaire vont permettre au héros de :
 Accéder à certaines scènes (indices, clés) | Johann & Mathias ?|
 
 ---
-### :mag: EXEMPLES D'OBJETS POSSIBLES
+### 🍴 : EXEMPLES D'OBJETS POSSIBLES
 
 | Caractéristiques | Exemples d'objets            |
 | -----------------|:-----------------------      |
