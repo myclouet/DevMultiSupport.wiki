@@ -3,17 +3,12 @@
 + Anabelle
 ---
 ## Sommaire
-<style>
-code.orange {
-  color: #F7A004 !important;
-}
-</style>
 
 - Sujet
 - Objectifs
 - Exemples d'objets
 - Inventaire de base (proposition)
-- Interrogations - <code class="orange">à voir en groupe</code>
+- Interrogations - <code color.orange>à voir en groupe</code>
 
 ### :bulb:SUJET
 
