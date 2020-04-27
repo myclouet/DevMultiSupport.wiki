@@ -43,7 +43,7 @@ Exemples de pages de l’application « Entre Ténèbre et Abysse : La Marque »
 ---
 ### :muscle: PAGES (autres fonctionnalités):
 - Certaines app proposent une immersion en temps réelle avec des jeux pouvant durer sur quelques jours et des réceptions de messages sous forme de notifications lorsque le personnage doit avancer.
--	Différentes catégories de personnage sont parfois proposées
+-	Différentes catégories de personnages sont parfois proposées
 -	Le personnage peut choisir un certain nombre de compétences
 -	La musique est appréciée par les joueurs
 -	Les illustrations également
