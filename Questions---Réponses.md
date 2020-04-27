@@ -23,6 +23,6 @@
 
 | Prénom | Date | Question | Réponse |
 | --- | --- | --- | --- |
-| Johann | 27/04 | C'est quoi le workflow niveau Git ? | Johann : voir la page [Gitflow](https://github.com/myclouet/DevMultiSupport/wiki/Gitflow) |
+| Johann | 27/04 | On fait comment pour Git ? | Johann : voir la page [Gitflow](https://github.com/myclouet/DevMultiSupport/wiki/Gitflow) |
 | Boris | 27/04 | Pourquoi l'id des classes est un string ? | Johann : les back-ends génèrent des séquences de chiffres et de lettres, plus sécurisées que des nombres |
 | Johann | 27/04 | On sauvegarde comment la progression dans les scènes ? SQLite ? | |
