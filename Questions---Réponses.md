@@ -3,7 +3,7 @@
 | Prénom | Date | Question | Réponse |
 | --- | --- | --- | --- |
 | Johann | 27/04 | Qui saisit les dates de début et fin de tâche dans le planing ? | Johann : merci d'avoir posé la question. Ceux qui sont en charge de la tâche |
-| Johann | 27/04 | Qui met à jour le kanban board ? | Johann : ceux qui sont en charge de la tâche |
+| Johann | 27/04 | Qui met à jour le kanban board ? | Johann : tout le monde. Chaque binôme est responsable de ses étiquettes |
 
 ### Questions concernant la conception
 
