@@ -1,5 +1,27 @@
-### Vos questions aux chefs de projets
+### Questions concernant l'organisation
 
 | Prénom | Date | Question | Réponse |
-| --- | --- | ---  | --- |
+| --- | --- | --- | --- |
 |  |  |   |  |
+
+### Questions concernant la conception
+
+| Prénom | Date | Question | Réponse |
+| --- | --- | --- | --- |
+| Johann | 27/07 | Combien de scènes crée-t-on ? Une par binôme ? |  |
+| Boris | 27/07 | Combien de personnages ? | Johann : pas plus que de scènes :smile: |
+
+### Questions concernant le jeu (règles, déroulement)
+
+| Prénom | Date | Question | Réponse |
+| --- | --- | --- | --- |
+| Johann | 27/04 | Quand le héros fuit un combat, revient-il sur la scène précédente ? |  |
+| Johann | 27/04 | Est-ce que Dhareshsaw peut ne pas rencontrer de personnage sur une scène ? | |
+
+### Questions concernant le développement
+
+| Prénom | Date | Question | Réponse |
+| --- | --- | --- | --- |
+| Johann | 27/04 | C'est quoi le workflow niveau Git ? | Johann : Voir la page [Gitflow](https://github.com/myclouet/DevMultiSupport/wiki/Gitflow) |
+| Boris | 27/04 | Pourquoi l'id des classes est un string ? | Johann : les back-ends génèrent des séquences de chiffres et de lettres, plus sécurisés que des nombres |
+| Johann | 27/04 | On sauvegarde comment la progression dans les scènes ? | |
