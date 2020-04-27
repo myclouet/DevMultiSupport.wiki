@@ -2,7 +2,7 @@
 
 | Prénom | Date | Question | Réponse |
 | --- | --- | --- | --- |
-| Johann | 27/04 | Qui saisit les dates de débit et fin de tâche dans le planing ? | Johann : merci d'avoir posé la question. Ceux qui sont en charge de la tâche |
+| Johann | 27/04 | Qui saisit les dates de début et fin de tâche dans le planing ? | Johann : merci d'avoir posé la question. Ceux qui sont en charge de la tâche |
 | Johann | 27/04 | Qui met à jour le kanban board ? | Johann : ceux qui sont en charge de la tâche |
 
 ### Questions concernant la conception
