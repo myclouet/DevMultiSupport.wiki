@@ -16,7 +16,7 @@
 
 | Prénom | Date | Question | Réponse |
 | --- | --- | --- | --- |
-| Johann | 27/04 | Quand le héros fuit un combat, revient-il sur la scène précédente ? |  |
+| Mathias | 25/04 | Quand le héros fuit un combat, revient-il sur la scène précédente ? | Johann : ça me conviendrait |
 | Johann | 27/04 | Est-ce que Dhareshsaw peut ne pas rencontrer de personnage sur une scène ? | |
 
 ### Questions concernant le développement
