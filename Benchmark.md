@@ -7,7 +7,9 @@
 ---
 ### Sommaire
 
-[TOC]
+- Définition
+- Pages (la base)
+- Pages (autres fonctionnalités)
 ---
 ### :bulb: DÉFINITION
 
