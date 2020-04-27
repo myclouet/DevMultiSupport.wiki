@@ -55,8 +55,8 @@ Exemples de pages de l’application « Entre Ténèbre et Abysse : La Marque »
 - Les personnages peuvent-ils gagner des pouvoirs :télékinesie, force, lévitation, illusion, feu, protection, 
         télépathie...
 - Nombre de fins alternatives et affrontement final ?
--      Cible : âge d'ou découle langage, combats ...
--      Genre : SF, Fantasy, Polar 
--      Plusieurs niveaux de difficulté ?
+- Cible : âge d'ou découle langage, combats ...
+- Genre : SF, Fantasy, Polar 
+- Plusieurs niveaux de difficulté ?
 - Plusieurs niveaux de difficulté
 
