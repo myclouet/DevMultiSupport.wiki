@@ -4,13 +4,13 @@
 + Autres bienvenue :)
 ---
 ## Description du benchmark
-
 L'objectif du benchmark est de récupérer des connaissances sur des projets similaires 
+
 ---
 ## Sommaire
 
 [TOC]
-
+---
 ### :bulb: DÉFINITION
 
 ![](https://i.imgur.com/BkrLHhW.png)
@@ -28,6 +28,7 @@ _Entre Ténèbre et Abysse : La Marque
 _Entre Ténèbre et Abysse : La Mégère
 _Transomnie livre jeu d’horreur
 
+---
 ### :book: PAGES (la base):
 -	Intro à l’histoire
 -	Tutoriel
@@ -39,6 +40,7 @@ Exemples de pages de l’application « Entre Ténèbre et Abysse : La Marque »
 ![Page d'accueil](https://i.imgur.com/1C6DKJo.png)
 ![](https://i.imgur.com/MaWNTeX.png)
 
+---
 ### :muscle: PAGES (autres fonctionnalités):
 - Certaines app proposent une immersion en temps réelle avec des jeux pouvant durer sur quelques jours et des réceptions de messages sous forme de notifications lorsque le personnage doit avancer.
 -	Différentes catégories de personnage sont parfois proposées
