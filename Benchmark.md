@@ -52,5 +52,11 @@ Exemples de pages de l’application « Entre Ténèbre et Abysse : La Marque »
 -	Des app proposent au joueur de revenir en arrière dans les différents paragraphes déjà parcourus
 -	Une carte du jeu peut être proposée dont certaines sont interactives (pas seulement pour montrer où le joueur se trouve – le joueur peut se « balader » sur la carte)
 -	Une feuille pour que le joueur puisse prendre des notes.
+-       Les personnages peuvent-ils gagner des pouvoirs :télékinesie, force, lévitation, illusion, feu, protection, 
+        télépathie...
+-      Nombre de fins alternatives et affrontement final ?
+-      Cible : âge d'ou découle langage, combats ...
+-      Genre : SF, Fantasy, Polar 
+-      Plusieurs niveaux de difficulté ?
 
 
