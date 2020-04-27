@@ -12,10 +12,10 @@ code.orange {
 - Sujet
 - Objectifs
 - Exemples d'objets
-- Inventaire de base (<code class="orange">proposition</code>)
-- Interrogations - à voir en groupe
+- Inventaire de base (proposition)
+- Interrogations - <code class="orange">à voir en groupe</code>
 
-### SUJET
+### :bulb:SUJET
 
 ![](https://i.imgur.com/z44AK9K.png)
 
