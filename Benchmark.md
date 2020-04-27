@@ -58,5 +58,5 @@ Exemples de pages de l’application « Entre Ténèbre et Abysse : La Marque »
 - Cible : âge d'ou découle langage, combats ...
 - Genre : SF, Fantasy, Polar 
 - Plusieurs niveaux de difficulté ?
-- Plusieurs niveaux de difficulté
+- Possibilité de tricher avec une contrepartie 
 
