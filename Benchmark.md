@@ -3,11 +3,7 @@
 + Anabelle
 + Autres bienvenue :)
 ---
-
-:::info
-L'objectif du benchmark est de récupérer des connaissances sur des projets similaires 
-:::
-
+> L'objectif du benchmark est de récupérer des connaissances sur des projets similaires 
 ---
 ### Sommaire
 
