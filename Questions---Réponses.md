@@ -17,7 +17,7 @@
 | Prénom | Date | Question | Réponse |
 | --- | --- | --- | --- |
 | Mathias | 25/04 | Quand le héros fuit un combat, revient-il sur la scène précédente ? | Johann : ça me conviendrait |
-| Johann | 27/04 | Est-ce que Dhareshsaw peut ne pas rencontrer de personnage sur une scène ? | |
+| Johann | 27/04 | Est-ce que Dhareshsaw peut ne pas rencontrer de personnage sur une scène ? |Elodie: oui dans la mesure ou Daresh récupère des objets une scène peut aussi être dédiée à la récupération ( début par exemple) |
 
 ### Questions concernant le développement
 
