@@ -22,7 +22,7 @@ En ligne, on trouve :
 * et les applications jeu dont vous êtes le héros.
 
 Le e-book s’apparente aux livres que nous connaissons déjà et l’application, elle, ne nécessite pas qu’on s’équipe de dés ou qu’on mette à jour un tableau de bord sur une feuille. Tout est géré par l’appli. Les différents choix n’amène pas à une page du livre qu’on va chercher mais se formalise par des boutons avec des choix qui nous amène dans de nouvelles scènes.
-On peut trouver plusieurs genre comme : SF, Fantasy, Polar, etc.
+On peut trouver plusieurs genres comme : SF, Fantasy, Polar, etc.
 
 >Exemple d'app mobile:
 >_Lifeline (a eu beaucoup de succès et lancé ce concept revu au goût du jour en version app)
