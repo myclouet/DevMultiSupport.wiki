@@ -12,7 +12,7 @@
 | --- | --- | --- | --- |
 | Johann | 27/07 | Combien de scènes crée-t-on ? Une par binôme ? |  |
 | Boris | 27/07 | Combien de personnages ? | Johann : pas plus que de scènes :smile: |
-| Johann | 28/07 | Les maquettes, on les fait en mode paysage ou portrait ? | |
+| Johann | 28/07 | Les maquettes, on les fait en mode paysage ou portrait ? | Anabelle: je propose le mode portrait|
 
 ### Questions concernant le jeu (règles, déroulement)
 
