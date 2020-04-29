@@ -8,7 +8,7 @@
 | --- | --- | --- | --- | --- | --- |
 | Anabelle |  | Sauterelle | / | / | / |
 Boris | Bobo | Corbeau |  |  |  |
-Dhareshsaw |  | Escargot | Aléatoire | Aléatoire | Aléatoire |
+Dhareshsaw |  | Escargot | Aléatoire | Aléatoire |Bonobo
 Elodie |  |  |  |  |  |
 Hervé |  | Sanglier |  |  |  |
 Jean-Christophe | Jean-Christo | Crapaud |  |  |  |
@@ -18,5 +18,5 @@ Noémie |  | Fourmi | / | / | / |
 Paula |  | Koala | / | / | / |
 Raphaël | Rapha | Lama | / | / | / |
 Thierry | Titou | Tatou | / | / | / |
-Vanessa |  | Chichilla | / | / | / |
+Vanessa |  | Chat | / | / | / |
 Yvan |  | Habitant | / | / | / |
