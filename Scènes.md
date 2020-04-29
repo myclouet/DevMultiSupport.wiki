@@ -7,8 +7,20 @@
 Le scénario est réalisé via twinery : [twinery](http://twinery.org/2/#!/stories) + 
 [fichier html à importer](https://github.com/myclouet/DevMultiSupport/blob/master/documents/twinery-story.html)
 
-| N° | Nom | Description | Combat | Bonus | Scène(s) suivante(s) |
-| --- | --- | --- | --- | --- | --- |
-| 1 | Exemple | Rencontre avec Yvan le vers blanc | Non | 2 points d'endurance | 2, 5 |
-| 2 | Exemple | Bataille avec Jean-Christo le crapaud | Oui | L'arme du méchant | 1, 3, 6 |
-| 3 | Cour d'habitation | il traverse la cour. Le propriétaire traverse aussi -> jet de dés 1: se fait écraser et meurt, 2: se fait shooter et atterit dans le jardin ou y a le crapaud par exemple (scene 2) et gagne 3 points de chance 3 à 6: arrive au bout, choisit le champ de maïs (scene x) ou le talus (scene y) et gagne 1 pt chance mais perd 1 pt d'endurance | Non | selon résultat du jet de dés | 2,x,y (n° à définir) |
+| N° | Nom | Description | Combat | Rencontre | Bonus | Scène(s) suivante(s) |
+| --- | --- | --- | --- | --- | --- | --- |
+| 0 | Départ | Dhareshsaw cherche à rejoindre ses potes qui organisent une teuf vegan dans un champ de salades. 3 chemins s'offrent à lui | Non | /  | / | A définir |
+| 1 | La clé du champ | Anabelle remet la clé à Dhareshsaw | Non | Anabelle la sauterelle | Clé du champ | A définir |
+| 2 | La potion | Paula donne la potion de bonne fortune à Dhareshsaw | Non | Paula le koala | Potion | A définir |
+| 3 | La binouse | Raphaël donne une bière anti-limace à Dhareshsaw | Non | Rapha le lama | Bière | A définir |
+| 4 | Cour d'habitation | Dhareshsaw traverse la cour. Le propriétaire traverse aussi -> jet de dés 1: se fait écraser et meurt, 2: se fait shooter et atterit dans le jardin ou y a le crapaud par exemple (scene 2) et gagne 3 points de chance 3 à 6: arrive au bout, choisit le champ de maïs (scene x) ou le talus (scene y) et gagne 1 pt chance mais perd 1 pt d'endurance | Non | Yvan l'habitant | selon résultat du jet de dés | 2,x,y (n° à définir) |
+| 5 | La langue du crapaud | Dhareshsaw combat le terrifiant JC | Oui | Jean-Christo le crapaud | Potion | A définir |
+| 6 | Attention aux sabots | Dhareshsaw combat Johann | Oui | Yoyo le bourricot | 2 points d'endurance | A définir |
+| 7 | ? | Dhareshsaw combat Elodie | Oui | Elodie | A définir | A définir |
+| 8 | Ca va saigner | Dhareshsaw croise la route du dangereux Hervé | Oui | Hervé le sanglier | 3 points de force | A définir |
+| 9 | Le cadeau du corbeau | Dhareshsaw rencontre le malicieux Boris | Oui | Bobo le corbeau | Objet à définir | A définir |
+| 10 | Slow motion | Dhareshsaw combat Mathias la limace | Oui | Mathias la limace | 1 point d'endurance | A définir |
+| 11 | ? | Noémie donne un truc | Non | Noémie la fourmi | A définir | A définir |
+| 12 | ? | Thierry donne un truc | Non | Titou le tatou  | A définir | A définir |
+| 13 | ? | Vanessa donne de l'endurance | Non | Vanessa le chinchilla  | 3 points d'endurance | A définir |
+| 14 | La teuf | Dhareshsaw entre dans le champ et bouffe de la salade avec ses pote | Non | /  | / | / |
