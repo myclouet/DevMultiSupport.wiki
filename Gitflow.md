@@ -8,6 +8,6 @@ Ce mode de fonctionnement permet de garder la master bien propre ;)
 
 
 ***
-> :triangular_flag_on_post: 
+:triangular_flag_on_post: 
 > ### Pour voir un exemple de création de feature et de bug fix, c'est [ici](https://docs.google.com/presentation/d/1BXvTcnmLALPZvkY2cV-t-W-BLw8ow6-Oqcm70Wloj7Y/edit?usp=sharing) !  
 > (le sommaire est cliquable)
