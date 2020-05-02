@@ -5,7 +5,7 @@
 | Johann | 27/04 | Qui saisit les dates de début et fin de tâche dans le planing ? | Johann : merci d'avoir posé la question. Ceux qui sont en charge de la tâche|
 | Johann | 27/04 | Qui met à jour le kanban board ? | Johann : tout le monde. Chaque binôme est responsable de ses étiquettes |
 | Anabelle| 28/04 | Réorganisation temporaire sur les tâches du binome Yvan/Thierry? |Anabelle: nous sommes à dispo d'Yvan si besoin selon les retours de la réunion du 29/04 à 13h |
-| Hervé | 01/05 | Le planning est en mode lecture uniquement, on ne peut pas le modifier ? | Si, il peut être modifié mais, il faut juste faire une demande d'autorisation|
+| Hervé | 01/05 | Le planning est en mode lecture uniquement, on ne peut pas le modifier ? | Anabelle: le planning peut être modifié, il faut juste faire une demande d'autorisation la 1ere fois|
 > Pour info, ces liens se trouvent en base de chaque pages dans le footer
 
 ### Questions concernant la CONCEPTION
