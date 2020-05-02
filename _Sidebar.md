@@ -3,6 +3,7 @@
   * [Activité Partielle AF](https://github.com/myclouet/DevMultiSupport/wiki/Activité-partielle-AF)
   * [Questions/Réponses](https://github.com/myclouet/DevMultiSupport/wiki/Questions---Réponses)
   * [Compte rendus](https://github.com/myclouet/DevMultiSupport/wiki/CR-suivi-projet)
+	* [Modèle de CR](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/modele.md)
   * [Gitflow](https://github.com/myclouet/DevMultiSupport/wiki/Gitflow)
 * [TACHES PRINCIPALES](https://github.com/myclouet/DevMultiSupport/wiki/Taches-principales)
 	* [ANALYSE](https://github.com/myclouet/DevMultiSupport/wiki/Analyse)
