@@ -5,3 +5,9 @@ Il s'agit d'un modèle hiérarchique simple qui tend à s'universaliser. On cré
 Ce mode de fonctionnement permet de garder la master bien propre ;)
 
 ![Gitflow](https://wac-cdn.atlassian.com/dam/jcr:b5259cce-6245-49f2-b89b-9871f9ee3fa4/03%20(2).svg?cdnVersion=974)
+
+
+***
+> :triangular_flag_on_post: 
+> ### Pour voir un exemple de création de feature et de bug fix, c'est [ici](https://docs.google.com/presentation/d/1BXvTcnmLALPZvkY2cV-t-W-BLw8ow6-Oqcm70Wloj7Y/edit?usp=sharing) !  
+> (le sommaire est cliquable)
