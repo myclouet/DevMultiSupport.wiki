@@ -10,4 +10,7 @@ Ebauches de mockups
 
 ![](https://github.com/myclouet/DevMultiSupport/blob/master/documents/Draft%20mockups%20horizontaux.JPG)
 
+![](https://github.com/myclouet/DevMultiSupport/blob/master/documents/ArnaudMaq.JPG)
+
+
 Préférence pour les mockups verticaux ou horizontaux ?
