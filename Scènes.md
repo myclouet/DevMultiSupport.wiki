@@ -22,5 +22,5 @@ Le scénario est réalisé via twinery : [twinery](http://twinery.org/2/#!/stori
 | 10 | Slow motion | Dhareshsaw combat Mathias la limace | Oui | Mathias la limace | 1 point d'endurance | A définir |
 | 11 | ? | Noémie donne un truc | Non | Noémie la fourmi | A définir | A définir |
 | 12 | ? | Thierry donne un truc | Non | Titou le tatou  | A définir | A définir |
-| 13 | ? | Vanessa donne de l'endurance | Non | Vanessa le chinchilla  | 3 points d'endurance | A définir |
+| 13 | La récompense | Vanessa donne de l'endurance | Non | Vanessa le chat  | 3 points d'endurance | A définir |
 | 14 | La teuf | Dhareshsaw, muni de la clé, entre dans le champ et bouffe de la salade avec ses potes | Non | /  | / | / |
