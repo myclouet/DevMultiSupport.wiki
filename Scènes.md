@@ -16,7 +16,7 @@ Le scénario est réalisé via twinery : [twinery](http://twinery.org/2/#!/stori
 | 4 | Cour d'habitation | Dhareshsaw traverse la cour. Le propriétaire traverse aussi -> jet de dés 1: se fait écraser et meurt, 2: se fait shooter et atterit dans le jardin ou y a le crapaud par exemple (scene 2) et gagne 3 points de chance 3 à 6: arrive au bout, choisit le champ de maïs (scene x) ou le talus (scene y) et gagne 1 pt chance mais perd 1 pt d'endurance | Non | Yvan l'habitant | selon résultat du jet de dés | 2,x,y (n° à définir) |
 | 5 | La langue du crapaud | Dhareshsaw combat le terrifiant JC | Oui | Jean-Christo le crapaud | Potion | A définir |
 | 6 | Attention aux sabots | Dhareshsaw combat Johann | Oui | Yoyo le bourricot | 2 points d'endurance | A définir |
-| 7 | Bavard comme une pie borgne | Dhareshsaw combat Didi la pie borgne perchée sur son arbre | Oui | Didi la pipelette | A définir | A définir |
+| 7 | Bavard comme une pie borgne | Dhareshsaw combat Elodie la pie borgne perchée sur son arbre | Oui | Didi la pipelette | A définir | A définir |
 | 8 | Ca va saigner | Dhareshsaw croise la route du dangereux Hervé | Oui | Hervé le sanglier | 3 points de force | A définir |
 | 9 | Le cadeau du corbeau | Dhareshsaw rencontre le malicieux Boris | Oui | Bobo le corbeau | Objet à définir | A définir |
 | 10 | Slow motion | Dhareshsaw combat Mathias la limace | Oui | Mathias la limace | 1 point d'endurance | A définir |
