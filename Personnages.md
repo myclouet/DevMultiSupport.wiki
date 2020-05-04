@@ -9,7 +9,7 @@
 | Anabelle |  | Sauterelle | / | / | / |
 Boris | Bobo | Corbeau |  |  |  |
 Dhareshsaw |  | Escargot | Aléatoire | Aléatoire |Bonobo
-Elodie |  |  |  |  |  |
+Elodie | Didi | Pie |  |  |  |
 Hervé |  | Sanglier |  |  |  |
 Jean-Christophe | Jean-Christo | Crapaud |  |  |  |
 Johann | Yoyo | Bourricot |  |  |  |
