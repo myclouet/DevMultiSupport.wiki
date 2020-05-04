@@ -10,7 +10,8 @@ Informations/Entités à sauvegarder :
 * Chaque scène que le héros franchit pour pouvoir retracer son parcours (id de la scène uniquement ou objet scène ?)
 * Le héro à chaque scène franchie pour retracer l’évolution de son statut (force, chance, endurance, ses objets). Le héro peut être sauvegardé à chaque arrivée dans la scène (par exemple).
 
-> « _Lorsque un joueur quitte puis relance le programme, il continue l’histoire dans l’état où il l’a laissé._ »
+> « _Lorsque un joueur quitte puis relance le programme, il continue l’histoire dans l’état_  
+_où il l’a laissée._ »
 
 L’état du jeu doit être automatiquement sauvegardé (= entités décrites ci-dessus) lorsque le joueur quitte le jeu pour être restauré lorsqu’il relance le programme.
 
