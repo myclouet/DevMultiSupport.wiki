@@ -7,3 +7,5 @@
 [CR3-29apr20 - point global](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/CR_29apr20_pointGlobal.docx)
 
 [CR4-29apr20-Scenes+perso+inventaire](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-04-29%20-%20R%C3%A9union%20sc%C3%A8nes%2Bperso%2Binventaire.docx)
+
+[CR5-04may20-point global](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/04Mai2020.md)
