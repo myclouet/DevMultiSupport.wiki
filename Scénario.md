@@ -4,4 +4,4 @@ Tâche gérée par:
 ***
 Scénario = arborescence des scènes
 Possibilité d'utiliser [Twinery](http://twinery.org/2/#!/stories) (mais pas obligé)  
-[Fichier html](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/twinery-story.html) pour Twinery.
+Le fichier pour Twinery en zippé dans le dossier **documents**. Ne pas le stocker directement en html, il n'aime pas trop...
