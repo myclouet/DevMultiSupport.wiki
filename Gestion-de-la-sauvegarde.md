@@ -8,7 +8,7 @@
 Utilisation d’un service sauvegarde accessible à n’importe quel moment du jeu.
 Informations/Entités à sauvegarder :
 * Chaque scène que le héros franchit pour pouvoir retracer son parcours (id de la scène uniquement ou objet scène ?)
-* Le héro à chaque scène franchie pour retracer l’évolution de son statut (force, chance, endurance, ses objets). Le héro peut être sauvegardé à chaque arrivée dans la scène (par exemple).
+* Le héros à chaque scène franchie pour retracer l’évolution de son statut (force, chance, endurance, ses objets). Le héros peut être sauvegardé à chaque arrivée dans la scène (par exemple).
 
 > « _Lorsque un joueur quitte puis relance le programme, il continue l’histoire dans l’état_  
 _où il l’a laissée._ »
@@ -18,7 +18,7 @@ L’état du jeu doit être automatiquement sauvegardé (= entités décrites ci
 > « _Suivant les choix que fait le joueur, son héros peut mourir. Dans ce cas là, le joueur recommence_
 _l’histoire du début, avec son personnage initial. La sauvegarde est également réinitialisée._ »
 
-En cas de mort, le statut initial du héro peut être retrouvé en récupérant le héro de la 1ère scène qui était la scène de départ du jeu. Ensuite, on réinitialise la sauvegarde.
+En cas de mort, le statut initial du héros peut être retrouvé en récupérant le héros de la 1ère scène qui était la scène de départ du jeu. Ensuite, on réinitialise la sauvegarde.
 
 **Questions** :  
 > « _Le déroulement de l’histoire est sauvegardé._ »  
