@@ -1,3 +1,3 @@
-![](https://drive.google.com/uc?export=view&id=1FAUpuceTh1sAWA-OyHzmMu27w7Yqqfke)
+![](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/Work%20Breakdown%20Structure%20(WBS).png)
 
 :mag_right: [WBS](https://drive.google.com/file/d/1FAUpuceTh1sAWA-OyHzmMu27w7Yqqfke/view?usp=sharing)
