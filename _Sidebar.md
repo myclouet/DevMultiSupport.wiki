@@ -10,7 +10,7 @@
 	* [ANALYSE](https://github.com/myclouet/DevMultiSupport/wiki/Analyse)
 		* [Benchmark](https://github.com/myclouet/DevMultiSupport/wiki/Benchmark)
 		* [Gestion des risques](https://github.com/myclouet/DevMultiSupport/wiki/Gestion-des-risques)
-		* [WBS](https://github.com/myclouet/DevMultiSupport/wiki/Work-Breakdown-Structure)
+		* [PBS et WBS](https://github.com/myclouet/DevMultiSupport/wiki/PBS-WBS)
 	* [CONCEPTION](https://github.com/myclouet/DevMultiSupport/wiki/Conception)
 		* [Arborescence de navigation](https://github.com/myclouet/DevMultiSupport/wiki/Arborescence-de-navigation)
 		* [Cas d'utilisation](https://github.com/myclouet/DevMultiSupport/wiki/Cas-d'utilisation)
