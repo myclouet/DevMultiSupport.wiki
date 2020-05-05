@@ -34,7 +34,7 @@
 
     Règle                      Affiche les règles du jeu
 
-Scènes                    Champs, arène…
+
 
 
 ***
