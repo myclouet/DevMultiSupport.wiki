@@ -26,13 +26,15 @@
     Message                    Bulle qui permet d'afficher les messages d'un personnage
 
 
-    WinLose                    Affiche après chaque combat si celui-ci est gagné ou perdu
+    WinLose                    Affiche après chaque combat si celui-ci est gagné ou perdu (Modal ?)
 
 
     Combat                     Affiche les 2 personnages qui s'affrontent
 
 
     Règle                      Affiche les règles du jeu
+
+Scènes                    Champs, arène…
 
 
 ***
