@@ -35,6 +35,9 @@
     Règle                      Affiche les règles du jeu
 
 
+    Scènes                    Affiche les scènes de combats ou des rencontre avec d'autres personnages de l'aventure
+
+
 
 
 ***
@@ -43,13 +46,13 @@
 
 ***
 
-    Personnages               Force, chance, endurance
+    Personnage               Force, chance, endurance
 
 
-    Objets                    Potion, bière, clé du champs...
+    Objet                    Potion, bière, clé du champs...
 
 
-    Scènes                    Champs, arène…
+    Scène                    Scènes de l'aventure  ( Id, nom...) 
 
 ***
 	
@@ -64,3 +67,9 @@
 
 
     Personnage jeu            Contient les caractéristiques des personnages
+
+    
+    Scènes                    Sauvegarder la dernière scène du parcours
+
+
+
