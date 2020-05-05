@@ -10,9 +10,7 @@ Le scénario est réalisé via twinery : [twinery](http://twinery.org/2/#!/stori
 | N° | Nom | Description | Combat | Rencontre | Bonus | Scène(s) suivante(s) |
 | --- | --- | --- | --- | --- | --- | --- |
 | 0 | Départ | Dhareshsaw cherche à rejoindre ses potes qui organisent une teuf vegan dans un champ de salades. 3 chemins s'offrent à lui | Non | /  | / | A définir |
-| 1 | La clé du champ | Dhareshaw l'escargot voit un truc qui bouge au sol => c'est Anabelle la sauterelle qui agonise, 
-elle a mangé trop de salade. Anabelle ne veut plus vivre cela et elle remet à Dhareshsaw la clé 
-du champ de salade pour ne plus céder à la tentation. | Non | Anabelle la sauterelle | Clé du champ | A définir |
+| 1 | La clé du champ | Dhareshaw l'escargot voit un truc qui bouge au sol -> c'est Anabelle la sauterelle qui agonise, elle a mangé trop de salade. Anabelle ne veut plus vivre cela et elle remet à Dhareshsaw la clé du champ de salade pour ne plus céder à la tentation. | Non | Anabelle la sauterelle | Clé du champ | A définir |
 | 2 | La potion | Paula donne la potion de bonne fortune à Dhareshsaw | Non | Paula le koala | Potion | A définir |
 | 3 | La binouse | Raphaël donne une bière anti-limace à Dhareshsaw | Non | Rapha le lama | Bière | A définir |
 | 4 | Cour d'habitation | Dhareshsaw traverse la cour. Le propriétaire traverse aussi -> jet de dés 1: se fait écraser et meurt, 2: se fait shooter et atterit dans le jardin ou y a le crapaud par exemple (scene 2) et gagne 3 points de chance 3 à 6: arrive au bout, choisit le champ de maïs (scene x) ou le talus (scene y) et gagne 1 pt chance mais perd 1 pt d'endurance | Non | Yvan l'habitant | selon résultat du jet de dés | 2,x,y (n° à définir) |
