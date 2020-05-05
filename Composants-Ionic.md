@@ -35,7 +35,7 @@
     Règle                      Affiche les règles du jeu
 
 
-    Scènes                    Affiche les scènes de combats ou des rencontre avec d'autres personnages de l'aventure
+    Scènes                    Affiche les scènes de combats ou de rencontres avec d'autres personnages de l'aventure
 
 
 
