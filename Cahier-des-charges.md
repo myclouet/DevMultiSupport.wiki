@@ -2,7 +2,7 @@
 | --- |
 
 Sommaire :  
-[[Requis techniques|##Requis-techniques]]
+[Requis techniques](##Requis-techniques)
 
 ## 1. Le projet
 
