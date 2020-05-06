@@ -8,7 +8,7 @@
 
 ### COMPOSANTS - DESCRIPTION
 
-    Accueil                    Possibilité de démarrer la partie
+    Accueil                    Page qui s'affiche lors du démarrage de l'application.
 
 
     Personnages                Affiche le personnage
