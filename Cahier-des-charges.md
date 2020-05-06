@@ -2,9 +2,9 @@
 | --- |
 
 Sommaire :  
-[Description du projet](#Description-du-projet)
-[L'histoire](#L-histoire)
-[Requis techniques](#Requis-techniques)
+:one: [Description du projet](#Description-du-projet)  
+[L'histoire](#L-histoire)  
+[Requis techniques](#Requis-techniques)  
 
 ## <a name="Description-du-projet"></a>1. Description du projet
 
