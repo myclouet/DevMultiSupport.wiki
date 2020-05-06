@@ -38,7 +38,7 @@
     Histoire                   Récit de l'histoire                  
 
 
-    Scènes                    Affiche les scènes de combats ou de rencontres avec d'autres personnages de l'aventure
+    Scènes                     Affiche les scènes de combats ou de rencontres avec d'autres personnages de l'aventure
 
 
 
@@ -66,10 +66,13 @@
     Sauvegarde                Sauvegarde l'état du jeu
 
 
-    État du jeu               Fil conducteur du déroulé du jeu
+    État du jeu               Fil conducteur du déroulé du jeu ( A supprimer ? )
 
 
     Personnage jeu            Contient les caractéristiques des personnages
+
+
+    Objets                    Contient la liste des objets gagnés ou
 
     
     Scènes                    Sauvegarder la dernière scène du parcours
