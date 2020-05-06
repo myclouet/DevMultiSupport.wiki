@@ -8,6 +8,7 @@
   * [Gitflow](https://github.com/myclouet/DevMultiSupport/wiki/Gitflow)
 * [TACHES PRINCIPALES](https://github.com/myclouet/DevMultiSupport/wiki/Taches-principales)
 	* [ANALYSE](https://github.com/myclouet/DevMultiSupport/wiki/Analyse)
+		* [Cahier des charges](https://github.com/myclouet/DevMultiSupport/wiki/Cahier-des-charges)
 		* [Benchmark](https://github.com/myclouet/DevMultiSupport/wiki/Benchmark)
 		* [Gestion des risques](https://github.com/myclouet/DevMultiSupport/wiki/Gestion-des-risques)
 		* [PBS et WBS](https://github.com/myclouet/DevMultiSupport/wiki/PBS-WBS)
