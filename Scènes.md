@@ -16,7 +16,7 @@
 | 7 | Bavard comme une pie borgne | Dhareshsaw combat Elodie la pie borgne perchée sur son arbre | Oui | Didi la pipelette | A définir | A définir |
 | 8 | Ca va saigner | Dhareshsaw croise la route du dangereux Hervé -> Dareshaw se retrouve face à un terrain complètement retourné, éventré sur toute sa surface, mais c'est le chemin le plus direct. Courageux, il continue difficilement son chemin et se retrouve face à l'auteur des faits : Hervé le sanglier, qui se dit qu'un peu de protéines sous la dent ne lui ferait pas de mal -> fiiiiight | Oui | Hervé le sanglier | 3 points de force | A définir |
 | 9 | Le cadeau du corbeau | Dhareshsaw rencontre le malicieux Boris | Oui | Bobo le corbeau | Objet à définir | A définir |
-| 10 | Slow motion | Dhareshsaw combat Mathias la limace | Oui | Mathias la limace | 1 point d'endurance | A définir |
+| 10 | La limace capitaliste | Dhareshsaw combat Mathias la limace qui refuse de le laisser partir sans payer parce qu'il a utilisé sa partie de ruisseau | Oui | Mathias la limace | 1 point d'endurance | A définir |
 | 11 | ? | Noémie donne un truc | Non | Noémie la fourmi | A définir | A définir |
 | 12 | ? | Titou le tatou tient un petit camion à pizzas qui ont la réputation de recharger les batteries. Dhareshsaw se dit qu'un petit détour vaudrait bien la peine. Le champ de salades est encore loin, qui sait quels pièges il va encore rencontrer ? Il commande une Quatre-saisons bien garnie, avec un filet d'huile piquante pour ramper plus vite. | Non | Titou le tatou  | 2 points de force | A définir |
 | 13 | La récompense | Vanessa donne de l'endurance | Non | Vanessa le chat  | 3 points d'endurance | A définir |
