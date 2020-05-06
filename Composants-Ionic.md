@@ -34,6 +34,9 @@
 
     Règle                      Affiche les règles du jeu
 
+   
+    Histoire                   Récit de l'histoire                  
+
 
     Scènes                    Affiche les scènes de combats ou de rencontres avec d'autres personnages de l'aventure
 
