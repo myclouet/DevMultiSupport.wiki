@@ -1,12 +1,10 @@
-| Caution : work in progress! |
-| --- |
-
-Sommaire :  
+## Sommaire :  
 :one: [Description du projet](#Description-du-projet)  
 :two: [L'histoire](#L-histoire)  
 :three: [Eléments du jeu](#Elements-du-jeu)  
 :four: [Gestion des combats](#Gestion-des-combats)  
 :five: [Requis techniques](#Requis-techniques)  
+***
 
 ## <a name="Description-du-projet"></a>1. Description du projet
 
@@ -17,7 +15,7 @@ Sur ce modèle, l'application devra proposer un mode de récit non linéaire.
 Le personnage principal a un objectif, une mission, et les différents cheminements reviennent vers cet objectif ; il y aura une « grande fin » qui correspondra à l'accomplissement de la mission.
 
 L'application aura pour nom **Dhareshsaw l'escargot**, nom du héros que le joueur incarnera.
-
+***
 
 ## <a name="L-histoire"></a>2. L'histoire
 
@@ -32,7 +30,7 @@ Une fois ce bonus collecté, le héros choisit une direction vers une nouvelle s
 Le héros rencontre un adversaire. Un combat s'engage (cf. gestion des combats).
 
 :heavy_exclamation_mark: **Important** : Le joueur ne peut pas revenir volontairement à une scène précédente mais un choix peut potentiellement le faire.
-
+***
 
 ## <a name="Elements-du-jeu"></a>3. Éléments du jeu
 
@@ -51,7 +49,7 @@ Les objets peuvent être des armes (augmentant éventuellement ses pouvoirs) ou 
 ### 3.3 Sauvegarde
 Le déroulement de l’histoire est sauvegardé. Lorsque un joueur quitte puis relance le programme, il doit pouvoir commencer une nouvelle partie ou continuer l’histoire dans l’état où il l’a laissé.
 Suivant les choix que fait le joueur, son héros peut mourir. Dans ce cas là, le joueur recommence l’histoire du début, avec son personnage initial. La sauvegarde est également réinitialisée.
-
+***
 
 ## <a name="Gestion-des-combats"></a>4. Gestion des combats
 Au cours de l’aventure, le joueur peut être amené à réaliser des combats. Ces combats peuvent être de différentes sortes :
@@ -67,6 +65,7 @@ Le jet de dé correspond à une variable aléatoire, variant de 1 à 6. Il convi
 
 Parfois, le joueur peut fuir un combat. La fuite a réussi si chance joueur > jet de dé  
 Il revient alors sur la scène précédente. La scène de combat qu'il vient de fuir n'est plus disponible à la sélection.
+***
 
 ## <a name="Requis-techniques"></a>5. Requis techniques :
 
