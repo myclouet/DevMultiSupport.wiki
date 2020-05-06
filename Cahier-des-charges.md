@@ -3,8 +3,10 @@
 
 Sommaire :  
 :one: [Description du projet](#Description-du-projet)  
-[L'histoire](#L-histoire)  
-[Requis techniques](#Requis-techniques)  
+:two: [L'histoire](#L-histoire)  
+:three: [Eléments du jeu](#Eléments-du-jeu)  
+:four: [Gestion des combats](#Gestion-des-combats)  
+:five: [Requis techniques](#Requis-techniques)  
 
 ## <a name="Description-du-projet"></a>1. Description du projet
 
@@ -17,37 +19,41 @@ Le personnage principal a un objectif, une mission, et les différents chemineme
 L'application aura pour nom **Dhareshsaw l'escargot**, nom du héros que le joueur incarnera.
 
 
-## <a name="L-histoire"></a>L'histoire
+## <a name="L-histoire"></a>2. L'histoire
 
 L’histoire (scénario) est découpée en scènes. Chaque scène est composée d’un texte qui décrit l’histoire et de plusieurs choix. Certaines scènes peuvent n'être accessibles que si le héros dispose d'un objet spécifique.  
 Les scènes sont de 2 types : rencontre amicale ou combat.   
 
-### Scène de rencontre
+### 2.1. Scène de rencontre
 Le héros rencontre un ami. La scène doit avoir une utilité pour la suite de l'histoire. L'ami peut donner des points de force/endurance/chance ou un objet au héros.
 Une fois ce bonus collecté, le héros choisit une direction vers une nouvelle scène.
 
-### Scène de combat
+### 2.2. Scène de combat
 Le héros rencontre un adversaire. Un combat s'engage (cf. gestion des combats).
 
 :heavy_exclamation_mark: **Important** : Le joueur ne peut pas revenir volontairement à une scène précédente mais un choix peut potentiellement le faire.
 
 
-## Éléments du jeu
+## <a name="Eléments-du-jeu"></a>3. Éléments du jeu
 
-### 5.1 Personnages
-Les personnages sont le héros, ses amis et ses adversaires. Les adversaires ont 3 caractéristiques (pouvoirs) : la force, l’endurance et la chance.
+### 3.1 Personnages
+Les personnages sont le héros, ses amis et ses adversaires. Le héros et les adversaires ont 3 caractéristiques (pouvoirs) : la force, l’endurance et la chance. Les valeurs des pouvoirs du héros sont déterminées aléatoirement au début de l'histoire.
+Par contre, les valeurs pour les adversaires sont fixées à l'avance. Cela évite que le héros soit éliminé au premier combat et aussi donne une cohérence au scénario : il serait étrange qu'un adversaire de type oiseau ait une force supérieure à un sanglier par exemple.  
+
 Seul le héros a un inventaire d'objets.  
 
-### 5.2 Inventaire
-Au départ de l’aventure, le héros dispose d’un inventaire de base puis les objets récupérés au cours de l’histoire sont ajoutés dans l’inventaire au fur et à mesure. Le héros peut perdre ou utiliser des objets, ce qui les fait disparaître de son inventaire.  
-Les objets peuvent être des armes (augmentant éventuellement ses pouvoirs) ou des éléments permettant d'accéder à des scènes.
+### 3.2 Inventaire
+Au départ de l’aventure, l'inventaire du héros est vide. Les objets récupérés au cours de l’histoire sont y ajoutés au fur et à mesure. Le héros peut perdre ou utiliser des objets, ce qui les fait disparaître de son inventaire.  
+Les objets peuvent être des armes (augmentant éventuellement ses pouvoirs) ou des éléments permettant d'accéder à des scènes.  
 
-### 5.3 Sauvegarde
+:heavy_exclamation_mark: Un objet ne peut être obtenu qu'une seule fois. Si le scénario fait repasser le héros par une scène déjà visitée, il ne gagne pas de nouveau bonus (ni pouvoir, ni objet).
+
+### 3.3 Sauvegarde
 Le déroulement de l’histoire est sauvegardé. Lorsque un joueur quitte puis relance le programme, il doit pouvoir commencer une nouvelle partie ou continuer l’histoire dans l’état où il l’a laissé.
 Suivant les choix que fait le joueur, son héros peut mourir. Dans ce cas là, le joueur recommence l’histoire du début, avec son personnage initial. La sauvegarde est également réinitialisée.
 
 
-## Gestion des combats
+## <a name="Gestion-des-combats"></a>4. Gestion des combats
 Au cours de l’aventure, le joueur peut être amené à réaliser des combats. Ces combats peuvent être de différentes sortes :
 * automatique : le joueur n’intervient pas dans l’issue du combat, celle-ci est obligatoire (ex: la mort, l’obtention d’un objet)
 * conditionnelle : le joueur n’intervient pas directement dans l’issue du combat, elle dépend des
@@ -60,8 +66,8 @@ conditions suivantes:
 Le jet de dé correspond à une variable aléatoire, variant de 1 à 6. Il conviendra donc de limiter les pouvoirs du héros afin qu'il ne cumule pas un nombre de points trop élevé qui rendrait le jet de dé non déterminant sur l'issue du combat.  
 
 Parfois, le joueur peut fuir un combat. La fuite a réussi si chance joueur > jet de dé  
+Il revient alors sur la scène précédente. La scène de combat qu'il vient de fuir n'est plus disponible à la sélection.
 
-
-## <a name="Requis-techniques"></a>Requis techniques :
+## <a name="Requis-techniques"></a>5. Requis techniques :
 
 L'application devra disposer d'une portabilité multi-plateforme (navigateurs internet, smartphones Android et Apple). Pour cela, nous souhaitons que vous utilisiez le framework Ionic.
