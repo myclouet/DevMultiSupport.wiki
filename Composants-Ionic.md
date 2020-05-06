@@ -75,7 +75,7 @@
     Objets                    Contient la liste des objets disponibles
 
     
-    Scènes                    Sauvegarder la dernière scène du parcours
+    Scènes                    Sauvegarde la dernière scène du parcours (en cours)
 
 
 
