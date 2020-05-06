@@ -4,7 +4,7 @@
 Sommaire :  
 :one: [Description du projet](#Description-du-projet)  
 :two: [L'histoire](#L-histoire)  
-:three: [Eléments du jeu](#Eléments-du-jeu)  
+:three: [Eléments du jeu](#Elements-du-jeu)  
 :four: [Gestion des combats](#Gestion-des-combats)  
 :five: [Requis techniques](#Requis-techniques)  
 
@@ -34,7 +34,7 @@ Le héros rencontre un adversaire. Un combat s'engage (cf. gestion des combats).
 :heavy_exclamation_mark: **Important** : Le joueur ne peut pas revenir volontairement à une scène précédente mais un choix peut potentiellement le faire.
 
 
-## <a name="Eléments-du-jeu"></a>3. Éléments du jeu
+## <a name="Elements-du-jeu"></a>3. Éléments du jeu
 
 ### 3.1 Personnages
 Les personnages sont le héros, ses amis et ses adversaires. Le héros et les adversaires ont 3 caractéristiques (pouvoirs) : la force, l’endurance et la chance. Les valeurs des pouvoirs du héros sont déterminées aléatoirement au début de l'histoire.
