@@ -30,3 +30,6 @@ En cas de mort, le statut initial du héros peut être retrouvé en récupérant
 Voir avec le professeur : il me semble qu’elle avait parlé que d’une architecture client Ionic.
 
 https://github.com/myclouet/DevMultiSupport/blob/develop/documents/Gestion%20de%20la%20sauvegarde.docx
+
+** schématisation de l'algorithme de sauvegarde/restauration ** :
+https://github.com/myclouet/DevMultiSupport/blob/develop/documents/algo_Gestion_sauvegarde.pptx
