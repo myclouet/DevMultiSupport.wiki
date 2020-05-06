@@ -66,7 +66,7 @@
     Sauvegarde                Sauvegarde l'état du jeu
 
 
-    État du jeu               Fil conducteur du déroulé du jeu ( A supprimer ? )
+    État du jeu               Fil conducteur du déroulé du jeu ( À supprimer ? )
 
 
     Personnage jeu            Contient les caractéristiques des personnages
