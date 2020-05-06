@@ -11,13 +11,13 @@
     Accueil                    Page qui s'affiche lors du démarrage de l'application.
 
 
-    Personnage                 Affiche le personnage (héro ou adversaire ou allié)
+    Personnage                 Affiche le personnage (héro - adversaire - allié)
 
 
     Dé                         Permet de générer un lancé de dé
 
 
-    Options                    Permet de choisir un objet
+    Objets                     Permet de choisir un objet
 
 
     Caractéristiques           Affiche les caractéristiques du personnage
