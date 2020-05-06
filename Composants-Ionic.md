@@ -41,6 +41,9 @@
     Scènes                     Affiche les scènes de combats ou de rencontres avec d'autres personnages de l'aventure
 
 
+    FinPartie                  Composant de fin de partie.
+
+
 
 
 ***
