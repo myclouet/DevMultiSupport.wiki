@@ -11,7 +11,7 @@
     Accueil                    Page qui s'affiche lors du démarrage de l'application.
 
 
-    Personnages                Affiche le personnage
+    Personnage                 Affiche le personnage (héro ou adversaire ou allié)
 
 
     Dé                         Permet de générer un lancé de dé
