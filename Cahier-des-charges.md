@@ -60,6 +60,6 @@ Le jet de dé correspond à une variable aléatoire, variant de 1 à 6. Il convi
 Parfois, le joueur peut fuir un combat. La fuite a réussi si chance joueur > jet de dé  
 
 
-## Requis techniques :
+## <a name="Requis-techniques"></a>Requis techniques :
 
 L'application devra disposer d'une portabilité multi-plateforme (navigateurs internet, smartphones Android et Apple). Pour cela, nous souhaitons que vous utilisiez le framework Ionic.
