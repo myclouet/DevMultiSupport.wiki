@@ -14,9 +14,6 @@
     Personnage                 Affiche le personnage (héro - adversaire - allié)
 
 
-    Dé                         Permet de générer un lancé de dé
-
-
     Objets                     Permet de choisir un objet
 
 
