@@ -72,7 +72,7 @@
     Personnage jeu            Contient les caractéristiques des personnages
 
 
-    Objets                    Contient la liste des objets gagnés ou
+    Objets                    Contient la liste des objets disponibles
 
     
     Scènes                    Sauvegarder la dernière scène du parcours
