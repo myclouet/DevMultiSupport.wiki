@@ -81,8 +81,12 @@ Thierry le cabri
 
 ---
 ### Elections :
-+ Chef de projet = Anabelle (8 voix)
-+ Chef de projet adjoint = Johann (9 traîtres)...on sait qui a écrit du coup
+:trophy: Chef de projet = Anabelle (8 voix)  
+:trophy: Chef de projet adjoint = Johann  (9voix)  
+
+* Edit :  
+Le 05 mai Anabelle transfert sa charge à Johann et quitte l'animation du projet.  
+Le poste d'adjoint est vacant, en attente de candidature.
 ---
 
 
