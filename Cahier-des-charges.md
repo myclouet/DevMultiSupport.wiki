@@ -2,9 +2,11 @@
 | --- |
 
 Sommaire :  
+[Description du projet](#Description-du-projet)
+[L'histoire](#L-histoire)
 [Requis techniques](#Requis-techniques)
 
-## 1. Le projet
+## <a name="Description-du-projet"></a>1. Description du projet
 
 Il s'agit de créer une application de type **livre-jeu** (aussi connu sous le nom de livre dont vous êtes le héros, marque déposée par Gallimard).
 Les livres-jeux sont des livres dont les paragraphes sont numérotés. À la fin de la lecture d'un paragraphe, le lecteur a le choix entre plusieurs possibilités, représentant les actions du personnage qu'il incarne. Ces possibilités renvoient à d'autres paragraphes, qui développent les conséquences des choix du lecteur. Les paragraphes ne sont donc pas lus dans l'ordre des numéros, et chaque lecteur ne lira pas les mêmes paragraphes, puisqu'il ne fera pas les mêmes choix.
@@ -15,7 +17,7 @@ Le personnage principal a un objectif, une mission, et les différents chemineme
 L'application aura pour nom **Dhareshsaw l'escargot**, nom du héros que le joueur incarnera.
 
 
-## L'histoire
+## <a name="L-histoire"></a>L'histoire
 
 L’histoire (scénario) est découpée en scènes. Chaque scène est composée d’un texte qui décrit l’histoire et de plusieurs choix. Certaines scènes peuvent n'être accessibles que si le héros dispose d'un objet spécifique.  
 Les scènes sont de 2 types : rencontre amicale ou combat.   
