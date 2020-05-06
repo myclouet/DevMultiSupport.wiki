@@ -1,0 +1,10 @@
+| Date | Heure | Durée | Type | Objet principal |
+| --- |  --- | --- | --- | --- |
+| 21/04/2020 | 16:00 | 1:20 | Point hebdo | Kick-off [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/CR_21apr20_LivreHeros.docx) |
+| 23/04/2020 | 08:30 | 1:00 | Atelier | Histoire [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/CR_23apr20_pointTrameHistoire%2BNouvellesTaches.docx) |
+| 29/04/2020 | 08:30 | 1:00 | Point hebdo | Github [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/CR_29apr20_pointGlobal.docx) |
+| 29/04/2020 | 13:00 | 1:10 | Atelier | Scènes+perso+inventaire [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-04-29%20-%20R%C3%A9union%20sc%C3%A8nes%2Bperso%2Binventaire.docx) |
+| 04/05/2020 | 08:30 | 0:30 | Point hebdo | Tuto Gitflow, cahier des charges [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/04Mai2020.md) |
+| 05/05/2020 | 15:30 | 1:20 | Atelier | Sauvegarde [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-05-05%20-%20Sauvegarde.md) |
+| 06/05/2020 | 13:30 | 1:00 | Atelier | Composants Ionic [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-05-06%20-%20Composants%20Ionic.md) |
+| 11/05/2020 | 08:30 |  | Point hebdo |  |
