@@ -2,7 +2,7 @@
 * [PAGES UTILES](https://github.com/myclouet/DevMultiSupport/wiki/Pages-utiles)
   * [Activité Partielle AF](https://github.com/myclouet/DevMultiSupport/wiki/Activité-partielle-AF)
   * [Questions/Réponses](https://github.com/myclouet/DevMultiSupport/wiki/Questions---Réponses)
-  * [Calendrier des réunions + CR](https://github.com/myclouet/DevMultiSupport/wiki/Calendrier-des-r%C3%A9unions---CR)
+  * [Calendrier des réu + CR](https://github.com/myclouet/DevMultiSupport/wiki/Calendrier-des-r%C3%A9unions---CR)
   * [Gitflow](https://github.com/myclouet/DevMultiSupport/wiki/Gitflow)
 * [TACHES PRINCIPALES](https://github.com/myclouet/DevMultiSupport/wiki/Taches-principales)
 	* [ANALYSE](https://github.com/myclouet/DevMultiSupport/wiki/Analyse)
