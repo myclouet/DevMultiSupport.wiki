@@ -20,7 +20,7 @@
     Objets                     Permet de choisir un objet
 
 
-    Caractéristiques           Affiche les caractéristiques du personnage
+    Caractéristiques           Affiche les caractéristiques du personnage (Force - chance - endurance)
 
 
     Message                    Bulle qui permet d'afficher les messages d'un personnage
