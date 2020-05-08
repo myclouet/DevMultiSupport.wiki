@@ -1,4 +1,4 @@
-| Date | Heure | Durée | Type | Objet principal |
+| Date | Heure | Durée | Type | Objet principal - Lien CR |
 | --- |  --- | --- | --- | --- |
 | 21/04/2020 | 16:00 | 1:20 | Point hebdo | Kick-off [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/CR_21apr20_LivreHeros.docx) |
 | 23/04/2020 | 08:30 | 1:00 | Atelier | Histoire [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/CR_23apr20_pointTrameHistoire%2BNouvellesTaches.docx) |
@@ -7,4 +7,5 @@
 | 04/05/2020 | 08:30 | 0:30 | Point hebdo | Tuto Gitflow, cahier des charges [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/04Mai2020.md) |
 | 05/05/2020 | 15:30 | 1:20 | Atelier | Sauvegarde [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-05-05%20-%20Sauvegarde.md) |
 | 06/05/2020 | 13:30 | 1:00 | Atelier | Composants Ionic [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-05-06%20-%20Composants%20Ionic.md) |
+| 08/05/2020 | 16:00 | 0:40 | Atelier | Pages rencontre/combat [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-05-08%20-%20Composant%20scene.md) |
 | 11/05/2020 | 08:30 |  | Point hebdo |  |
