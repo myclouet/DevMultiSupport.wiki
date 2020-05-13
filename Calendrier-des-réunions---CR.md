@@ -9,4 +9,5 @@
 | 06/05/2020 | 13:30 | 1:00 | Atelier | Composants Ionic [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-05-06%20-%20Composants%20Ionic.md) |
 | 08/05/2020 | 16:00 | 0:40 | Atelier | Pages rencontre/combat [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-05-08%20-%20Composant%20scene.md) |
 | 11/05/2020 | 08:30 | 1:00 | Point hebdo | Les nouvelles tâches de dev [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-05-11%20-%20Weekly.md) |
+| 15/05/2020 | 10:00 |  | Atelier | Scénario |
 | 18/05/2020 | 08:30 |  | Point hebdo |  |
