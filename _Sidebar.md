@@ -4,6 +4,7 @@
   * [Questions/Réponses](https://github.com/myclouet/DevMultiSupport/wiki/Questions---Réponses)
   * [Calendrier des réu + CR](https://github.com/myclouet/DevMultiSupport/wiki/Calendrier-des-r%C3%A9unions---CR)
   * [Gitflow](https://github.com/myclouet/DevMultiSupport/wiki/Gitflow)
+  * [Trucs et astuces](https://https://github.com/myclouet/DevMultiSupport/wiki/Trucs-et-astuces)
 * [TACHES PRINCIPALES](https://github.com/myclouet/DevMultiSupport/wiki/Taches-principales)
 	* [ANALYSE](https://github.com/myclouet/DevMultiSupport/wiki/Analyse)
 		* [Cahier des charges](https://github.com/myclouet/DevMultiSupport/wiki/Cahier-des-charges)
