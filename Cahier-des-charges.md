@@ -82,11 +82,11 @@ L'application devra disposer d'une portabilité multi-plateforme (navigateurs in
 ## Macro-calendrier :
 * 21/04/2020 : lancement du projet
 * 13/05/2020 : présentation de la conception
-* 15/06/2020 : début des tests
-* 24/06/2020 : présentation de l’application
+* 24/06/2020 : présentation d'un prototype de l’application
+* octobre : livraison de l'application
  
 ## Budget :
-Le vide intersidéral, c’est la ligne 13 du métro par rapport à nos moyens…
+Le vide intersidéral, c’est la ligne 13 du métro aux heures de pointe par rapport à nos moyens…
  
 ## Ressources :
-14 développeurs hyper-motivés !
+13 développeurs hyper-motivés et un chef de projet tyrannique (pléonasme) !
