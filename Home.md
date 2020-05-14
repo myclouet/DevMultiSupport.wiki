@@ -86,7 +86,7 @@ Thierry le cabri
 
 * Edit :  
 Le 05 mai Anabelle transfert sa charge à Johann et quitte l'animation du projet.  
-Le poste d'adjoint est vacant, en attente de candidature.
+Le poste d'adjoint est récupéré par Jean-Christophe le 14 mai.
 ---
 
 
