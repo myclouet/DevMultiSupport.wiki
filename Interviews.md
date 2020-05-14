@@ -1,6 +1,6 @@
 **Thèmes à viser pendant l'interview**  
   
-->Temps (temps nécéssaire pour finir un jeu, pour effectuer une action...etc...)  
+->Temporalités (temps nécessaire pour finir un jeu, pour effectuer une action...etc...)  
 ->Jouabilité (choix des armes, des persos, impact sur le jeu etc...)  
 ->Texte (Quantité, images etc...)  
 ->Univers (Quel univers est plaisant: persos, monde, imaginaire etc...)  
