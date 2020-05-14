@@ -11,7 +11,7 @@
 		* [Benchmark](https://github.com/myclouet/DevMultiSupport/wiki/Benchmark)
 		* [Gestion des risques](https://github.com/myclouet/DevMultiSupport/wiki/Gestion-des-risques)
 		* [PBS et WBS](https://github.com/myclouet/DevMultiSupport/wiki/PBS-WBS)
-                * [Interviews] 
+                * [PBS et WBS](https://github.com/myclouet/DevMultiSupport/wiki/PBS-WBS) 
         	* [CONCEPTION](https://github.com/myclouet/DevMultiSupport/wiki/Conception)
 		* [Navigation](https://github.com/myclouet/DevMultiSupport/wiki/Arborescence-de-navigation)
 		* [Cas d'utilisation](https://github.com/myclouet/DevMultiSupport/wiki/Cas-d'utilisation)
