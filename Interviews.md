@@ -1,4 +1,4 @@
-**Thèmes à viser pendant l'interview**  
+**Thèmes à évoquer pendant l'interview**  
   
 :arrow_forward: Temporalité (temps nécessaire pour finir un jeu, pour effectuer une action...etc...)  
 :arrow_forward: Jouabilité (possibilité de choisir les armes, les persos, impact sur le jeu etc...)  
