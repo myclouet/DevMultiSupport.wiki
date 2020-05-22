@@ -7,4 +7,6 @@
 :arrow_forward: Qu'est ce qui est repoussant/attrayant dans un jeu (généralité)
 
 ### Interviews : 
-[Mayssoun Hammed](https://github.com/myclouet/DevMultiSupport/blob/develop/interviews/Mayssoun%20Hammed.md)
+[Mayssoun Hammed](https://github.com/myclouet/DevMultiSupport/blob/develop/interviews/Mayssoun%20Hammed.md)  
+[Romane Muller](https://github.com/myclouet/DevMultiSupport/blob/develop/interviews/Romane%209%20ans)  
+[Théo Valente](https://github.com/myclouet/DevMultiSupport/blob/develop/interviews/theoValente.md)  
