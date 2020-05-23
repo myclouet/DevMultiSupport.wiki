@@ -46,22 +46,25 @@ scène 12. J'ai rédigé cette scène à ta place en attendant ton retour. Tu es
 | 17 | La teuf | Dhareshsaw, muni de la clé, entre dans le champ et bouffe de la salade avec ses potes | Non | /  | / | / |
 | 18 | La teuf | Dhareshsaw, muni de la clé, entre dans le champ et bouffe de la salade avec ses potes | Non | /  | / | / |
 | 19 | La teuf | Dhareshsaw, muni de la clé, entre dans le champ et bouffe de la salade avec ses potes | Non | /  | / | / |
-| 20 | La teuf | Dhareshsaw, muni de la clé, entre dans le champ et bouffe de la salade avec ses potes | Non | /  | / | / |
-| 21 | La teuf | Dhareshsaw, muni de la clé, entre dans le champ et bouffe de la salade avec ses potes | Non | /  | / | / |
-| 22 | La teuf | Dhareshsaw, muni de la clé, entre dans le champ et bouffe de la salade avec ses potes | Non | /  | / | / |
-| 23 | La teuf | Dhareshsaw, muni de la clé, entre dans le champ et bouffe de la salade avec ses potes | Non | /  | / | / |
-| 24 | La teuf | Dhareshsaw, muni de la clé, entre dans le champ et bouffe de la salade avec ses potes | Non | /  | / | / |
-| 25 | La teuf | Dhareshsaw, muni de la clé, entre dans le champ et bouffe de la salade avec ses potes | Non | /  | / | / |
-| 26 | La teuf | Dhareshsaw, muni de la clé, entre dans le champ et bouffe de la salade avec ses potes | Non | /  | / | / |
-| 27 | La teuf | Dhareshsaw, muni de la clé, entre dans le champ et bouffe de la salade avec ses potes | Non | /  | / | / |
-| 28 | La teuf | Dhareshsaw, muni de la clé, entre dans le champ et bouffe de la salade avec ses potes | Non | /  | / | / |
-| 29 | La teuf | Dhareshsaw, muni de la clé, entre dans le champ et bouffe de la salade avec ses potes | Non | /  | / | / |
-| 30 | La teuf | Dhareshsaw, muni de la clé, entre dans le champ et bouffe de la salade avec ses potes | Non | /  | / | / |
-| 31 | La teuf | Dhareshsaw, muni de la clé, entre dans le champ et bouffe de la salade avec ses potes | Non | /  | / | / |
-| 32 | La teuf | Dhareshsaw, muni de la clé, entre dans le champ et bouffe de la salade avec ses potes | Non | /  | / | / |
-| 33 | La teuf | Dhareshsaw, muni de la clé, entre dans le champ et bouffe de la salade avec ses potes | Non | /  | / | / |
-| 34 | La teuf | Dhareshsaw, muni de la clé, entre dans le champ et bouffe de la salade avec ses potes | Non | /  | / | / |
-| 35 | La teuf | Dhareshsaw, muni de la clé, entre dans le champ et bouffe de la salade avec ses potes | Non | /  | / | / |
-| 36 | La teuf | Dhareshsaw, muni de la clé, entre dans le champ et bouffe de la salade avec ses potes | Non | /  | / | / |
-| 37 | La teuf | Dhareshsaw, muni de la clé, entre dans le champ et bouffe de la salade avec ses potes | Non | /  | / | / |
-| 38 | La teuf | Dhareshsaw, muni de la clé, entre dans le champ et bouffe de la salade avec ses potes | Non | /  | / | / |
+| 20 | La teuf | - "Allez-vous faire voir avec vos concours débiles" vous exclamez-vous avant de tourner la coquille au crapaud. Vous vous dirigez vers la sortie lorsqu'un choc contre votre coquille vous fait vaciller puis tomber sur le côté. JC est là, vert de rage, la langue pendante se répétant "me refuser le concours de bave à moi !!!". Le combat est inévitable.
+Si vous perdez c'est par là.
+Si vous gagnez c'est par ici
+ | Non | /  | / | / |
+| 21 | Après le crapaud | Dhareshsaw, muni de la clé, entre dans le champ et bouffe de la salade avec ses potes | Non | /  | / | / |
+| 22 | Yoyo le bourricot | Dhareshsaw, muni de la clé, entre dans le champ et bouffe de la salade avec ses potes | Non | /  | / | / |
+| 23 | A changer | Dhareshsaw, muni de la clé, entre dans le champ et bouffe de la salade avec ses potes | Non | /  | / | / |
+| 24 | *** | *** | Non | /  | / | / |
+| 25 | Paula le koala | Dhareshsaw, muni de la clé, entre dans le champ et bouffe de la salade avec ses potes | Non | /  | / | / |
+| 26 | Après le koala | Dhareshsaw, muni de la clé, entre dans le champ et bouffe de la salade avec ses potes | Non | /  | / | / |
+| 27 | La route | Dhareshsaw, muni de la clé, entre dans le champ et bouffe de la salade avec ses potes | Non | /  | / | / |
+| 28 | Mathias la limace | Dhareshsaw, muni de la clé, entre dans le champ et bouffe de la salade avec ses potes | Non | /  | / | / |
+| 29 | Chassé | Dhareshsaw, muni de la clé, entre dans le champ et bouffe de la salade avec ses potes | Non | /  | / | / |
+| 30 | Élodie la pie | Dhareshsaw, muni de la clé, entre dans le champ et bouffe de la salade avec ses potes | Non | /  | / | / |
+| 31 | Anabelle la sauterelle | Dhareshsaw, muni de la clé, entre dans le champ et bouffe de la salade avec ses potes | Non | /  | / | / |
+| 32 | Bobo le corbeau | Dhareshsaw, muni de la clé, entre dans le champ et bouffe de la salade avec ses potes | Non | /  | / | / |
+| 33 | Framboises | Dhareshsaw, muni de la clé, entre dans le champ et bouffe de la salade avec ses potes | Non | /  | / | / |
+| 34 | Noémie la fourmi | Dhareshsaw, muni de la clé, entre dans le champ et bouffe de la salade avec ses potes | Non | /  | / | / |
+| 35 | Le champ des héros | Dhareshsaw, muni de la clé, entre dans le champ et bouffe de la salade avec ses potes | Non | /  | / | / |
+| 36 | Pré du sanglier | Dhareshsaw, muni de la clé, entre dans le champ et bouffe de la salade avec ses potes | Non | /  | / | / |
+| 37 | Hervé le sanglier| Dhareshsaw, muni de la clé, entre dans le champ et bouffe de la salade avec ses potes | Non | /  | / | / |
+| 38 | Champ de salade | Dhareshsaw, muni de la clé, entre dans le champ et bouffe de la salade avec ses potes | Non | /  | / | / |
