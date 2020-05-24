@@ -12,3 +12,6 @@
 * [Théo](https://github.com/myclouet/DevMultiSupport/blob/develop/interviews/theoValente.md)  
 * [Pierre](https://github.com/myclouet/DevMultiSupport/blob/develop/interviews/pierre.md)
 * [Gaëtan](https://github.com/myclouet/DevMultiSupport/blob/develop/interviews/Ga%C3%ABtan%208%20ans)
+* [anonyme 1](https://github.com/myclouet/DevMultiSupport/blob/develop/interviews/anonyme1.md)
+* [anonyme 2](https://github.com/myclouet/DevMultiSupport/blob/develop/interviews/anonyme2.md)  
+* [anonyme 3](https://github.com/myclouet/DevMultiSupport/blob/develop/interviews/anonyme3.md)  
