@@ -15,3 +15,4 @@
 * [anonyme 1](https://github.com/myclouet/DevMultiSupport/blob/develop/interviews/anonyme1.md)
 * [anonyme 2](https://github.com/myclouet/DevMultiSupport/blob/develop/interviews/anonyme2.md)  
 * [anonyme 3](https://github.com/myclouet/DevMultiSupport/blob/develop/interviews/anonyme3.md)  
+* [anonyme 4](https://github.com/myclouet/DevMultiSupport/blob/develop/interviews/anonyme4.md)  
