@@ -64,7 +64,7 @@
 ---
 ### Idée de l'histoire :-1:  :-1: 
 
-les aventures d'un escargot aves ses amis insectes:les aventures d'un escargot aves ses amis insectes:
+les aventures d'un escargot avec ses amis insectes:les aventures d'un escargot avec ses amis insectes :
 Dhareshsaw l'escargot
 Anabelle la sauterelle
 Noemie la fourmi
@@ -73,7 +73,7 @@ Johann la lucanene
 Raphael la coccinelle
 Boris l'ancylis
 Mathias la limace
-JC  le  scarabé 
+JC  le  scarabée 
 Paula le koala
 Yvan  le calamar géant/ le goëland
 Elodie le walabi
