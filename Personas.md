@@ -4,6 +4,8 @@ Age : 10 ans  et testeuse de ses parents
 Profession : Mangeuse de bonbons  
 Situation de famille : Cadette d'une famille de cinq enfant et unique fille  
 Niveau en informatique : Hyper douée en Candy Crush, maths et géo  
+
+## Caractéristiques :
 Sport : gardienne de but d'une équipe de foot, fait des compétitions  
 Populaire auprès de ses amis  
 Qualités morales : Capricieuse et courageuse
