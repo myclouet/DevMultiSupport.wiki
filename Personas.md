@@ -6,6 +6,7 @@ Situation de famille : Cadette d'une famille de cinq enfant et unique fille
 Niveau en informatique : Hyper douée en Candy Crush, maths et géo  
 Sport : gardienne de but d'une équipe de foot, fait des compétitions  
 Populaire auprès de ses amis  
+Qualités morales : Capricieuse et courageuse
 
 ## Objectifs :
 * aller dormir chez sa copine Jennifer qui a la télé dans sa chambre
