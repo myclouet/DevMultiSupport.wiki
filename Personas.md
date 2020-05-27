@@ -17,7 +17,7 @@ Niveau en informatique : Hyper douée en candy crush, maths et géo
 * Rentre d'une journée de travail à l'usine nike
 * cherche une alternative de jeu rpg car elle n'a pas les moyens de se monter une config de gamer
 * cherche un jeu rpg heroic fantasy écolo "peta" gratuit sur le store huawei du téléphone de sa mere
-* a besoin qu'une partie dure 15 minute soit le temp de cuisson des nouilles.
+* a besoin qu'une partie dure 15 minute soit le temps de cuisson des nouilles.
 * télécharge l'appli "le livre dont vous etes le héro"
 bonus :- passe un partie a debugger l'appli car c'est codé avec les pieds
 
