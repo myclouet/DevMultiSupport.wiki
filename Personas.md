@@ -1,9 +1,9 @@
 # Profil n°1 : 
-Identité :  Blagoundine  CAPET
-Age : 10 ans  et testeuse de ses parents
-Profession : Mangeuse de bonbons 
-Situation de famille : Enfant de famille 
-Niveau en informatique : Hyper douée en candy crush, maths et géo
+Identité :  Blagoundine  CAPET  
+Age : 10 ans  et testeuse de ses parents  
+Profession : Mangeuse de bonbons  
+Situation de famille : Enfant de famille  
+Niveau en informatique : Hyper douée en candy crush, maths et géo  
 
 ## Objectifs :
 * aller dormir chez sa copine Jennifer qui a la télé dans sa chambre
@@ -17,7 +17,7 @@ Niveau en informatique : Hyper douée en candy crush, maths et géo
 * Rentre d'une journée de travail à l'usine nike
 * cherche une alternative de jeu rpg car elle n'a pas les moyens de se monter une config de gamer
 * cherche un jeu rpg heroic fantasy écolo "peta" gratuit sur le store huawei du téléphone de sa mere
-* a besoin qu'une partie dure 15 minute soit le temps de cuisson des nouilles.
+* a besoin qu'une partie dure 15 minute soit le temp de cuisson des nouilles.
 * télécharge l'appli "le livre dont vous etes le héro"
 bonus :- passe un partie a debugger l'appli car c'est codé avec les pieds
 
