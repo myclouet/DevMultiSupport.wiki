@@ -1,7 +1,7 @@
 # Profil n°1 : 
 Identité :  Blagoundine  CAPET
 Age : 10 ans  et testeuse de ses parents
-Profession : Mangeuse de bombons 
+Profession : Mangeuse de bonbons 
 Situation de famille : Enfant de famille 
 Niveau en informatique : Hyper douée en candy crush, maths et géo
 
