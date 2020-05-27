@@ -27,8 +27,8 @@ Qualités morales : Capricieuse et courageuse
 * Elle cherche un jeu RPG heroic fantasy écolo "peta" gratuit sur le store
 * Elle a besoin qu'une partie dure 15 minutes soit le temps de cuisson des nouilles
 * Elle tombe sur l'appli "le livre dont vous etes le héro" et la télécharge
-* Sa première impression est positive car l'appli n'est pas multijoueur et c'est cool car elle n'aime pas les autres   * * 
-* Sa seconde impression est négative car elle déteste lire des kilomètres de blabla
+* Sa première impression est positive car l'appli n'est pas multijoueur et c'est cool car elle n'aime pas les autres  
+* Sa seconde impression est négative parce qu'elle déteste lire des kilomètres de blabla
 * A l'utilisation, elle a le seum car l'appli est codée avec les pieds
 
 2️⃣ 
