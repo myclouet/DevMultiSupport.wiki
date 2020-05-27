@@ -25,7 +25,7 @@
 		* [Personnages](https://github.com/myclouet/DevMultiSupport/wiki/Personnages)
 		* [Scènes](https://github.com/myclouet/DevMultiSupport/wiki/Sc%C3%A8nes)
 		* [Scénario](https://github.com/myclouet/DevMultiSupport/wiki/Sc%C3%A9nario)
-		* [Scénario](https://github.com/myclouet/DevMultiSupport/wiki/Personas)
+		* [Personas](https://github.com/myclouet/DevMultiSupport/wiki/Personas)
 	* [DEVELOPPEMENT](https://github.com/myclouet/DevMultiSupport/wiki/Developpement)
 		* [Header](https://github.com/myclouet/DevMultiSupport/wiki/Header)
 		* [Page d'accueil](https://github.com/myclouet/DevMultiSupport/wiki/Page-Ionic-accueil)
