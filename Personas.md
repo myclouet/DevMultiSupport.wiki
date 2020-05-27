@@ -21,5 +21,5 @@ Niveau en informatique : Hyper douée en Candy Crush, maths et géo
 bonus :- passe un partie a débugger l'appli car c'est codé avec les pieds
 
 2️⃣ 
-* Elle s'ennuie en classe et se met à jouer devant ses camarades pour les impressionner
+* Elle s'ennuie en classe et se met à jouer devant ses camarades pour les impressionner  
 * Elle menace de fuguer si on ne lui rend pas son jeu
