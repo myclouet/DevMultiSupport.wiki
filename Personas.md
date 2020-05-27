@@ -2,8 +2,9 @@
 Identité :  Blagoundine  CAPET  
 Age : 10 ans  et testeuse de ses parents  
 Profession : Mangeuse de bonbons  
-Situation de famille : Cadette d'une famille de cinq enfant et unique fille
+Situation de famille : Cadette d'une famille de cinq enfant et unique fille  
 Niveau en informatique : Hyper douée en Candy Crush, maths et géo  
+Sport : gardienne de but d'une équipe de foot, fait des compétitions  
 
 ## Objectifs :
 * aller dormir chez sa copine Jennifer qui a la télé dans sa chambre
@@ -11,6 +12,8 @@ Niveau en informatique : Hyper douée en Candy Crush, maths et géo
 * obtenir une augmentation substantielle de son pouvoir d’achat par une revalorisation de sa rente hebdomadaire, aussi connue sous le nom « argent de poche »
 * avoir un lapin nain pour faire des câlins mais pas nettoyer ses crottes
 * jouer à des jeux sur son iPhone 14 XL 512 Go arraché de haute lutte à ses radins de darons
+* Aime les personnages rebelle à fort caractère  
+
 
 ## Scénarios
 1️⃣ 
