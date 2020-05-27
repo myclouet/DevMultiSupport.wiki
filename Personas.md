@@ -31,4 +31,9 @@ bonus :- passe un partie a débugger l'appli car c'est codé avec les pieds
 
 2️⃣ 
 * Elle s'ennuie en classe et se met à jouer devant ses camarades pour les impressionner  
-* Elle menace de fuguer si on ne lui rend pas son jeu
+* Elle prétend à sa voisine qu'elle a réussi à atteindre la fin du jeu en parcourant seulement 3 scènes  
+* Sa voisine ne la croit pas et lui demande d'afficher son historique de jeu pour prouver ce qu'elle avance  
+* Anne affiche son historique et doit se rendre à l'évidence qu'elle a menti  
+* Sa voisine commence à l'embrouiller  
+* La professeure des écoles pète un câble et confisque le téléphone d'Anne  
+* Anne menace de fuguer si on ne lui rend pas son iPhone  
