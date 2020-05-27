@@ -1,7 +1,7 @@
 # Profil n°1 : 
 ![](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/Persona1.png)
 
-Identité :  Anne Estésia  
+**Identité :  Anne Estésia**  
 Age : 10 ans  et testeuse de ses parents  
 Profession : Mangeuse de bonbons  
 Situation de famille : Cadette d'une famille de cinq enfants et unique fille  
