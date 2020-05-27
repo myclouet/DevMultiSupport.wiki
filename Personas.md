@@ -1,11 +1,11 @@
 # Profil n°1 : 
 ![](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/Persona1.png)
 
-Identité :  Blagoundine  CAPET  
+Identité :  Anne Estésia  
 Age : 10 ans  et testeuse de ses parents  
 Profession : Mangeuse de bonbons  
 Situation de famille : Cadette d'une famille de cinq enfant et unique fille  
-Niveau en informatique : Hyper douée en Candy Crush, maths et géo  
+Compétences : Hyper douée en Candy Crush, maths et géo  
 
 ## Caractéristiques :
 Sport : gardienne de but d'une équipe de foot, fait des compétitions  
