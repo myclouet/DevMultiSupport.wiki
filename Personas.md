@@ -1,3 +1,5 @@
+![](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/Persona1.png)
+
 # Profil n°1 : 
 Identité :  Blagoundine  CAPET  
 Age : 10 ans  et testeuse de ses parents  
