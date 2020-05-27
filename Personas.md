@@ -39,3 +39,6 @@ Qualités morales : capricieuse et courageuse
 * Sa voisine commence à l'embrouiller  
 * La professeur des écoles pète un câble et confisque le téléphone d'Anne  
 * Anne menace de fuguer si on ne lui rend pas son iPhone  
+***
+
+# Profil n°2 : 
