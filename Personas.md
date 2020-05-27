@@ -4,13 +4,13 @@
 Identité :  Anne Estésia  
 Age : 10 ans  et testeuse de ses parents  
 Profession : Mangeuse de bonbons  
-Situation de famille : Cadette d'une famille de cinq enfant et unique fille  
+Situation de famille : Cadette d'une famille de cinq enfants et unique fille  
 Compétences : Hyper douée en Candy Crush, maths et géo  
 
 ## Caractéristiques :
 Sport : gardienne de but d'une équipe de foot, fait des compétitions  
-Populaire auprès de ses amis  
-Qualités morales : Capricieuse et courageuse
+Pas très populaire auprès de ses amis  
+Qualités morales : capricieuse et courageuse
 
 ## Objectifs :
 * aller dormir chez sa copine Jennifer qui a la télé dans sa chambre
@@ -37,5 +37,5 @@ Qualités morales : Capricieuse et courageuse
 * Sa voisine ne la croit pas et lui demande d'afficher son historique de jeu pour prouver ce qu'elle avance  
 * Anne affiche son historique et doit se rendre à l'évidence qu'elle a menti  
 * Sa voisine commence à l'embrouiller  
-* La professeure des écoles pète un câble et confisque le téléphone d'Anne  
+* La professeur des écoles pète un câble et confisque le téléphone d'Anne  
 * Anne menace de fuguer si on ne lui rend pas son iPhone  
