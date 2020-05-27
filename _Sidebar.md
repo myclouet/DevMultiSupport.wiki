@@ -12,6 +12,7 @@
 		* [Gestion des risques](https://github.com/myclouet/DevMultiSupport/wiki/Gestion-des-risques)
 		* [PBS et WBS](https://github.com/myclouet/DevMultiSupport/wiki/PBS-WBS)
 		* [Gantt initial](https://github.com/myclouet/DevMultiSupport/wiki/Gantt-initial)
+		* [Jalons et livrables](https://github.com/myclouet/DevMultiSupport/wiki/Jalons-et-livrables)
 		* [Interviews](https://github.com/myclouet/DevMultiSupport/wiki/Interviews) 
 	* [CONCEPTION](https://github.com/myclouet/DevMultiSupport/wiki/Conception)
 		* [Navigation](https://github.com/myclouet/DevMultiSupport/wiki/Arborescence-de-navigation)
