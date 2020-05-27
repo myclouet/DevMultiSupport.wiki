@@ -5,7 +5,7 @@
 Age : 10 ans  
 Profession : Mangeuse de bonbons  
 Situation de famille : Cadette d'une famille de cinq enfants et unique fille  
-Compétences : Hyper douée en Candy Crush, maths et géo  
+Compétences : ceinture noire de Candy Crush, math et géo  
 Hobbies : tester ses parents
 
 ## Caractéristiques :
@@ -30,7 +30,7 @@ Hobbies : tester ses parents
 * Elle tombe sur l'appli "le livre dont vous etes le héro" et la télécharge
 * Sa première impression est positive car l'appli n'est pas multijoueur et c'est cool car elle n'aime pas "_les autres_"  
 * Sa seconde impression est négative parce qu'elle déteste lire des kilomètres de blabla
-* A l'utilisation, elle a le seum. Faut pas se mentir : l'appli est codée avec les pieds...
+* A l'utilisation, elle a le seum. Faut pas se mentir : l'appli est codée avec les pieds ! Heureusement qu'elle est gratos...  
 
 2️⃣ 
 * Elle s'ennuie en classe et se met à jouer devant ses camarades pour les impressionner  
@@ -39,7 +39,7 @@ Hobbies : tester ses parents
 * Anne dévoile son historique et doit se rendre à l'évidence qu'elle a menti  
 * Sa voisine commence à l'embrouiller grave  
 * La professeur des écoles pète un câble et confisque le téléphone d'Anne  
-* Anne menace de fuguer si on ne lui rend pas son iPhone  
+* Cette dernière traite la prof de boloss et menace de fuguer si elle ne lui rend pas son iPhone  
 ***
 
 # Profil n°2 : 
