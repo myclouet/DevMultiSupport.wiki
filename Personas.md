@@ -23,11 +23,13 @@ Qualités morales : Capricieuse et courageuse
 
 ## Scénarios
 1️⃣ 
-* cherche une alternative de jeu rpg car elle n'a pas les moyens de se monter une config de gamer
-* cherche un jeu rpg heroic fantasy écolo "peta" gratuit sur le store huawei du téléphone de sa mère
-* a besoin qu'une partie dure 15 minutes soit le temps de cuisson des nouilles.
-* télécharge l'appli "le livre dont vous etes le héro"
-bonus :- passe un partie a débugger l'appli car c'est codé avec les pieds
+* Anne cherche une alternative de jeu RPG car elle n'a pas les moyens de se monter une config d'hardcore gamer
+* Elle cherche un jeu RPG heroic fantasy écolo "peta" gratuit sur le store
+* Elle a besoin qu'une partie dure 15 minutes soit le temps de cuisson des nouilles
+* Elle tombe sur l'appli "le livre dont vous etes le héro" et la télécharge
+* Sa première impression est positive car l'appli n'est pas multijoueur et c'est cool car elle n'aime pas les autres   * * 
+* Sa seconde impression est négative car elle déteste lire des kilomètres de blabla
+* A l'utilisation, elle a le seum car l'appli est codée avec les pieds
 
 2️⃣ 
 * Elle s'ennuie en classe et se met à jouer devant ses camarades pour les impressionner  
