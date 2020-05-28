@@ -44,7 +44,7 @@ Hobbies : tester ses parents
 
 # Profil n°2 : 
 
-PERSONNAGE
+## PERSONNAGE
 
 ![](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/image-2.png)
 
@@ -53,7 +53,7 @@ Il est depuis toujours passionné par l’informatique et les jeux vidéo, d’a
 Bernard, grand fan de musique country, rêve d’un voyage d’un mois aux Etats-Unis mais n’a jamais franchi le pas. Il prend des cours d’anglais à domicile depuis 1 an afin de se sentir prêt le moment venu.
 Grand passionné de jeux vidéo et de lecture pour occuper sa solitude, il s’est mis à jouer à une application sur portable intitulée « Dahreshsaw l’escargot », en souvenir de Nanard, un escargot qu’il essayait d’apprivoiser lorsqu’il avait 10 ans, et qui a fini sous les roues de la 2CV à son père.
 
-SCENARIOS
+## SCENARIOS
 1.	Bernard a passé sa journée à charger des palettes de bière pour un festival de musique chrétienne, sous une chaleur insoutenable en ce mois d’août. Complètement à plat, il s’assied dans son jardin pour siroter une petite binouze avant d’aller prendre sa douche. Il veut avancer dans sa partie de « Dhareshsaw l’escargot » pour se détendre, partie commencée il y a 2 semaines. 
 Il ouvre l’application en touchant l’icône sur l’écran du téléphone.
 Il veut reprendre sa partie sauvegardée en cliquant sur le bouton adéquat mais son téléphone glisse de ses doigts humides de transpiration et tombe. 
