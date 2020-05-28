@@ -48,10 +48,10 @@ Hobbies : tester ses parents
 
 ![](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/image-2.png)
 
-Bernard Legout, 56 ans, célibataire endurci, cariste chez Kronenbourg, assure le chargement des camions de livraison et se plait dans son boulot. 
-Il est depuis toujours passionné par l’informatique et les jeux vidéo, d’ailleurs son premier pc a été un Apple II, commercialisé pour la première fois en 1977, et qu’il s’est offert pour ses 15 ans grâce à l’argent de poche qu’il s’était fait depuis ses 8 ans en allant promener tous les jours le chien de sa voisine, intolérante au soleil.
-Bernard, grand fan de musique country, rêve d’un voyage d’un mois aux Etats-Unis mais n’a jamais franchi le pas. Il prend des cours d’anglais à domicile depuis 1 an afin de se sentir prêt le moment venu.
-Grand passionné de jeux vidéo et de lecture pour occuper sa solitude, il s’est mis à jouer à une application sur portable intitulée « Dahreshsaw l’escargot », en souvenir de Nanard, un escargot qu’il essayait d’apprivoiser lorsqu’il avait 10 ans, et qui a fini sous les roues de la 2CV à son père.
+* Bernard Legout, 56 ans, célibataire endurci, cariste chez Kronenbourg, assure le chargement des camions de livraison et se plait dans son boulot. 
+* Il est depuis toujours passionné par l’informatique et les jeux vidéo, d’ailleurs son premier pc a été un Apple II, commercialisé pour la première fois en 1977, et qu’il s’est offert pour ses 15 ans grâce à l’argent de poche qu’il s’était fait depuis ses 8 ans en allant promener tous les jours le chien de sa voisine, intolérante au soleil.
+* Bernard, grand fan de musique country, rêve d’un voyage d’un mois aux Etats-Unis mais n’a jamais franchi le pas. Il prend des cours d’anglais à domicile depuis 1 an afin de se sentir prêt le moment venu.
+* Grand passionné de jeux vidéo et de lecture pour occuper sa solitude, il s’est mis à jouer à une application sur portable intitulée « Dahreshsaw l’escargot », en souvenir de Nanard, un escargot qu’il essayait d’apprivoiser lorsqu’il avait 10 ans, et qui a fini sous les roues de la 2CV à son père.
 
 ## SCENARIOS
 1.	Bernard a passé sa journée à charger des palettes de bière pour un festival de musique chrétienne, sous une chaleur insoutenable en ce mois d’août. 
