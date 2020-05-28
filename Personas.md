@@ -43,3 +43,23 @@ Hobbies : tester ses parents
 ***
 
 # Profil n°2 : 
+
+PERSONNAGE
+
+ 
+
+Bernard Legout, 56 ans, célibataire endurci, cariste chez Kronenbourg, assure le chargement des camions de livraison et se plait dans son boulot. Il est depuis toujours passionné par l’informatique et les jeux vidéo, d’ailleurs son premier pc a été un Apple II, commercialisé pour la première fois en 1977, et qu’il s’est offert pour ses 15 ans grâce à l’argent de poche qu’il s’était fait depuis ses 8 ans en allant promener tous les jours le chien de sa voisine, intolérante au soleil.
+Bernard, grand fan de musique country, rêve d’un voyage d’un mois aux Etats-Unis mais n’a jamais franchi le pas. Il prend des cours d’anglais à domicile depuis 1 an afin de se sentir prêt le moment venu.
+Grand passionné de jeux vidéo et de lecture pour occuper sa solitude, il s’est mis à jouer à une application sur portable intitulée « Dahreshsaw l’escargot », en souvenir de Nanard, un escargot qu’il essayait d’apprivoiser lorsqu’il avait 10 ans, et qui a fini sous les roues de la 2CV à son père.
+
+SCENARIOS
+1.	Bernard a passé sa journée à charger des palettes de bière pour un festival de musique chrétienne, sous une chaleur insoutenable en ce mois d’août. Complètement à plat, il s’assied dans son jardin pour siroter une petite binouze avant d’aller prendre sa douche. Il veut avancer dans sa partie de « Dhareshsaw l’escargot » pour se détendre, partie commencée il y a 2 semaines. 
+Il ouvre l’application en touchant l’icône sur l’écran du téléphone.
+Il veut reprendre sa partie sauvegardée en cliquant sur le bouton adéquat mais son téléphone glisse de ses doigts humides de transpiration et tombe. 
+En le récupérant, il appuie sur le bouton qui lui fait démarrer une nouvelle partie et qui du coup efface la sienne ! 
+Bernard est énervé, il balance son téléphone, pète son écran et se boit 6 bières !!!
+
+2.	Bernard aimerait bien tester sa compréhension en anglais, il regarde la BBC à la tv mais ne comprend rien, il se dit qu’il pourrait peut-être jouer à son jeu « Dhareshsaw l’escargot » qui comporte beaucoup de texte et l’afficher en langue anglaise.
+Il ouvre l’application en touchant l’icône sur l’écran du téléphone. 
+Il clique sur l’onglet des paramètres.
+Mais il ne trouva jamais comment changer de langue…dommage…poor Bernard.
