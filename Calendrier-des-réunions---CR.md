@@ -14,3 +14,4 @@
 | 15/05/2020 | 10:00 | 1:30 | Atelier | Scénario [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-05-15%20-%20Sc%C3%A9nario.md) |
 | 25/05/2020 | 09:00 | 0:30 | Point hebdo | Interviews et scénario [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-05-25_weekly.md) |
 | 26/05/2020 | 08:30 | 4:30 | Cours |  |
+| 08/06/2020 | 08:30 |  | Weekly |  |
