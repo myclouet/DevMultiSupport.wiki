@@ -9,11 +9,11 @@
 | 06/05/2020 | 13:30 | 1:00 | Atelier | Composants Ionic [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-05-06%20-%20Composants%20Ionic.md) |
 | 08/05/2020 | 16:00 | 0:40 | Atelier | Pages rencontre/combat [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-05-08%20-%20Composant%20scene.md) |
 | 11/05/2020 | 08:30 | 1:00 | Point hebdo | Les nouvelles tâches de dev [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-05-11%20-%20Weekly.md) |
-| 13/05/2020 | 08:30 | 4:30 | Cours | Présentation de la conception [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-05-13%20-%20Cours.md) |
+| 13/05/2020 | 08:30 | 4:30 | Cours DEV | Présentation de la conception [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-05-13%20-%20Cours.md) |
 | 14/05/2020 | 16:45 | 0:40 | Atelier | Interviews [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-05-14%20-%20Interviews.md) |
 | 15/05/2020 | 10:00 | 1:30 | Atelier | Scénario [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-05-15%20-%20Sc%C3%A9nario.md) |
 | 25/05/2020 | 09:00 | 0:30 | Point hebdo | Interviews et scénario [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-05-25_weekly.md) |
-| 26/05/2020 | 08:30 | 4:30 | Cours | [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-05-26%20-%20Cours.md) |
+| 26/05/2020 | 08:30 | 4:30 | Cours DEV | [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-05-26%20-%20Cours.md) |
 | 27/05/2020 | 15:00 | 0:30 | Atelier | Scènes et inventaire [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-05-27%20-%20Scenes%20et%20inventaire.md) |
 | 28/05/2020 | 11:30 | 1:00 | Atelier | Risques [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-05-28%20-%20Risques.md) |
 | 08/06/2020 | 08:30 |  | Weekly |  |
