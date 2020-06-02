@@ -9,6 +9,7 @@
 	* [ANALYSE](https://github.com/myclouet/DevMultiSupport/wiki/Analyse)
 		* [Cahier des charges](https://github.com/myclouet/DevMultiSupport/wiki/Cahier-des-charges)
 		* [Benchmark](https://github.com/myclouet/DevMultiSupport/wiki/Benchmark)
+		* [Indicateurs](https://github.com/myclouet/DevMultiSupport/wiki/Indicateurs)
 		* [Gestion des risques](https://github.com/myclouet/DevMultiSupport/wiki/Gestion-des-risques)
 		* [PBS et WBS](https://github.com/myclouet/DevMultiSupport/wiki/PBS-WBS)
 		* [Gantt initial](https://github.com/myclouet/DevMultiSupport/wiki/Gantt-initial)
@@ -39,4 +40,3 @@
 		* [Règles du jeu](https://github.com/myclouet/DevMultiSupport/wiki/Page-r%C3%A8gles-du-jeu)
 		* [Footer](https://github.com/myclouet/DevMultiSupport/wiki/Composant-footer)
 	* [EVALUATION](https://github.com/myclouet/DevMultiSupport/wiki/Evaluation)
-		* [Indicateurs](https://github.com/myclouet/DevMultiSupport/wiki/Indicateurs)
