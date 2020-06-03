@@ -63,5 +63,5 @@ Bernard est énervé, il balance son téléphone, pète son écran et se boit 6 
 
 2.	Bernard aimerait bien tester sa compréhension en anglais, il regarde la BBC à la tv mais ne comprend rien, il se dit qu’il pourrait peut-être jouer à son jeu « Dhareshsaw l’escargot » qui comporte beaucoup de texte et l’afficher en langue anglaise.
 * Il ouvre l’application en touchant l’icône sur l’écran du téléphone. 
-* Il clique sur l’onglet des paramètres.
-* Mais il ne trouva jamais comment changer de langue…dommage…poor Bernard.
+* Il clique sur tous les boutons du footer.
+* Mais il ne trouva jamais comment changer de langue… dommage… poor Bernard !
