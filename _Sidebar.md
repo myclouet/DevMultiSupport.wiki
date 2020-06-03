@@ -29,6 +29,7 @@
 		* [Scènes](https://github.com/myclouet/DevMultiSupport/wiki/Sc%C3%A8nes)
 		* [Scénario](https://github.com/myclouet/DevMultiSupport/wiki/Sc%C3%A9nario)
 		* [Personas](https://github.com/myclouet/DevMultiSupport/wiki/Personas)
+		* [Structure hiérarchique des tâches](https://github.com/myclouet/DevMultiSupport/wiki/Structure-hi%C3%A9rarchique-des-t%C3%A2ches)
 	* [DEVELOPPEMENT](https://github.com/myclouet/DevMultiSupport/wiki/Developpement)
 		* [Header](https://github.com/myclouet/DevMultiSupport/wiki/Header)
 		* [Page d'accueil](https://github.com/myclouet/DevMultiSupport/wiki/Page-Ionic-accueil)
