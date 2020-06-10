@@ -9,7 +9,7 @@ Afin de donner un contexte plus dynamique lors des combats, les boutons adoptero
 
 Les header et footer vont se "répondre" visuellement en utilisant les mêmes couleurs mais en inversant leurs utilisations (premier plan/arrière plan).
 
-![](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/Palette.JPG)
+![](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/IHM/Palette.JPG)
 
 ***
 ## Fonds d'écrans
@@ -27,6 +27,8 @@ Le cas du fond d'écran des pages modales (inventaire, règles du jeu, historiqu
 La police Komika est de type bande dessinée, dans l'esprit du jeu.
 Par souci d'uniformité, Komika étant une police sans sérif, la seconde police a été choisie également sans sérif, dans un style neutre, habituel sur les boutons. Et pour ne pas multiplier les polices, elle servira aussi pour le header.
 
-![](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/Fonts.JPG)
+![](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/IHM/Fonts.JPG)
 
 ## Exemples
+
+![](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/IHM/Mockup%201.jpg)
