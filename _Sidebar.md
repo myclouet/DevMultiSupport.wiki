@@ -35,7 +35,7 @@
 		* [Header](https://github.com/myclouet/DevMultiSupport/wiki/Header)
 		* [Page d'accueil](https://github.com/myclouet/DevMultiSupport/wiki/Page-Ionic-accueil)
 		* [Comp. character](https://github.com/myclouet/DevMultiSupport/wiki/Composant-character)
-		* [Comp. inventaire](https://github.com/myclouet/DevMultiSupport/wiki/Composant-inventaire)
+		* [Page inventaire](https://github.com/myclouet/DevMultiSupport/wiki/Modale-inventaire)
 		* [Page scene](https://github.com/myclouet/DevMultiSupport/wiki/Page-Ionic-scene)
 		* [Page issue combat](https://github.com/myclouet/DevMultiSupport/wiki/Page-issue-combat)
 		* [Historique partie](https://github.com/myclouet/DevMultiSupport/wiki/Historique-partie)
