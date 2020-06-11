@@ -20,12 +20,13 @@ Le cas du fond d'écran des pages modales (inventaire, règles du jeu, historiqu
 ***
 ## Police de caractères
 
-2 polices ont été retenues :  
-♦️ Calibri pour le header et les boutons  
+3 polices ont été retenues :  
+♦️ Segoe Print pour le header
+♦️ Calibri pour les boutons  
 ♦️ [Komika](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/Komika.ttf) pour le texte descriptif des scènes
 
 La police Komika est de type bande dessinée, dans l'esprit du jeu.
-Par souci d'uniformité, Komika étant une police sans sérif, la seconde police a été choisie également sans sérif, dans un style neutre, habituel sur les boutons. Et pour ne pas multiplier les polices, elle servira aussi pour le header.
+Par souci d'uniformité, Komika étant une police sans sérif, les autres polices ont été choisies également sans sérif.
 
 ![](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/IHM/Fonts.JPG)
 
