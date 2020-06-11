@@ -32,4 +32,4 @@ Par souci d'uniformité, Komika étant une police sans sérif, les autres police
 
 ## Exemples
 
-![](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/IHM/Mockup%201.jpg)
+![](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/IHM/Photoshop%20mockups.jpg)
