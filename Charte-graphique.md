@@ -21,7 +21,7 @@ Le cas du fond d'écran des pages modales (inventaire, règles du jeu, historiqu
 ## Police de caractères
 
 3 polices ont été retenues :  
-♦️ Segoe Print pour le header
+♦️ Segoe Print pour le header  
 ♦️ Calibri pour les boutons  
 ♦️ [Komika](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/Komika.ttf) pour le texte descriptif des scènes
 
