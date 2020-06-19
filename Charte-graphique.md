@@ -33,3 +33,5 @@ Par souci d'uniformité, Komika étant une police sans sérif, les autres police
 ## Exemples
 
 ![](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/IHM/Photoshop%20mockups.jpg)
+
+:mag: [Agrandir](https://github.com/myclouet/DevMultiSupport/raw/develop/documents/IHM/Photoshop%20mockups.jpg)
