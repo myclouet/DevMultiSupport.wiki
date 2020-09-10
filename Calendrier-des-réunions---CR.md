@@ -22,4 +22,4 @@
 | 08/06/2020 | 08:30 | 1:00 | Weekly | MAJ planning |
 | 10/06/2020 | 13:30 | 1:30 | Atelier| Charte graphique |
 | 11/06/2020 | 08:30 | 4:30 | Cours DEV| [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-06-11%20Cours%20DEV.md) |
-| 22/06/2020 | 08:30 |  | Weekly |  |
+| 10/09/2020 | 08:45 | 11:45 | Cours IHM | Test prototype [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-09-10%20Cours%20IHM.md) |
