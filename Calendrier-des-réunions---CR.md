@@ -24,3 +24,4 @@
 | 11/06/2020 | 08:30 | 4:30 | Cours DEV| [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-06-11%20Cours%20DEV.md) |
 | 10/09/2020 | 08:45 | 02:00 | Cours IHM | Test prototype [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-09-10%20Cours%20IHM.md) |
 | 18/09/2020 | 10:00 | 01:10 | Point hebdo | Avancement du projet [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-09-18%20-%20Weekly.md) |
+| 22/09/2020 | 09:15 | 2:30 | Cours DEV | [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-09-22%20-%20Cours.md |
