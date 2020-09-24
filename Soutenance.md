@@ -1,3 +1,5 @@
+**Date** : Mercredi 21 octobre 2020 à 9:00
+
 **Déroulement** :
 * Présentation par le chef de projet
 * 5 minutes par personne
