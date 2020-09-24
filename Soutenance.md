@@ -15,8 +15,8 @@ A chacun de se positionner dans la liste ci-dessous.
 03. Hervé  
 04. Anabelle
 05. Elodie
-06. 
-07. 
+06. Yvan
+07. Thierry
 08. 
 09. 
 10. 
