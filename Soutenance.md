@@ -3,7 +3,7 @@
 * 5 minutes par personne
 * Conclusion par le chef de projet
 
-Vidéoprojection d'un support.
+Vidéoprojection d'un support. Chacun réalise ses diapo Powerpoint et me les envoie. Je les consoliderai dans le fichier diffusé.
 
 L'ordre de passage est à décider entre nous. A priori, il serait cohérent que les membres des binômes se succèdent.  
 A chacun de se positionner dans la liste ci-dessous.  
