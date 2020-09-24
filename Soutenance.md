@@ -1,0 +1,27 @@
+**Déroulement** :
+* Présentation par le chef de projet
+* 5 minutes par personne
+* Conclusion par le chef de projet
+
+Vidéoprojection d'un support.
+
+L'ordre de passage est à décider entre nous. A priori, il serait cohérent que les membres des binômes se succèdent.  
+A chacun de se positionner dans la liste ci-dessous.  
+
+01. Johann  
+02. Jean-Christophe  
+03. Hervé  
+04. 
+05. 
+06. 
+07. 
+08. 
+09. 
+10. 
+11. 
+12. 
+13. 
+14. 
+15. Johann
+
+
