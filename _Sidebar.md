@@ -42,5 +42,5 @@
 		* [Règles du jeu](https://github.com/myclouet/DevMultiSupport/wiki/Page-r%C3%A8gles-du-jeu)
 		* [Footer](https://github.com/myclouet/DevMultiSupport/wiki/Composant-footer)
 	* [EVALUATION](https://github.com/myclouet/DevMultiSupport/wiki/Evaluation)
-		* [Tests utilisabilité](https://github.com/myclouet/DevMultiSupport/wiki/Tests-utilisateurs)
+		* [Tests utilisateur](https://github.com/myclouet/DevMultiSupport/wiki/Tests-utilisateurs)
 		* [Soutenance](https://github.com/myclouet/DevMultiSupport/wiki/Soutenance)
