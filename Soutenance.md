@@ -18,7 +18,7 @@ A chacun de se positionner dans la liste ci-dessous.
 06. Yvan
 07. Thierry
 08. Mathias
-09. 
+09. Vanessa
 10. 
 11. 
 12. 
