@@ -16,7 +16,7 @@
 | 14 | 26/05/2020 | 08:30 | 4:30 | Cours DEV | [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-05-26%20-%20Cours.md) |
 | 15 | 27/05/2020 | 13:00 | 2:30 | Cours GdP | Indicateurs [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-05-27%20-%20Cours%20GdP.md) |
 | 16 | 27/05/2020 | 15:00 | 0:30 | Atelier | Scènes et inventaire [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-05-27%20-%20Scenes%20et%20inventaire.md) |
-| 17 | 27/05/2020 | 15:45 | 2:15 | Cours IHM | Personas [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-06-27%20-%20Cours%20IHM.md) |
+| 17 | 27/05/2020 | 15:45 | 2:15 | Cours IHM | Personas [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-05-27%20-%20Cours%20IHM.md) |
 | 18 | 28/05/2020 | 11:30 | 1:00 | Atelier | Risques [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-05-28%20-%20Risques.md) |
 | 19 | 03/06/2020 | 16:00 | 1:00 | Atelier | IHM : structure des tâches [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-06-03%20-%20Structure%20IHM.md) |
 | 20 | 08/06/2020 | 08:30 | 1:00 | Weekly | MAJ planning |
