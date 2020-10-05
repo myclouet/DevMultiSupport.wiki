@@ -1,5 +1,3 @@
-## Bibliothèque d'histoires
-
 Dans le cadre du cours d'IHM, il nous a été demandé de réfléchir à la possibilité de faire évoluer l'application afin qu'elle puisse proposer plusieurs histoires, dans le but de prolonger sa durée de vie.
 La réflexion se limite à la partie conception. Aucun développement n'est demandé.
 
