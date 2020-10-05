@@ -20,7 +20,7 @@
 | 18 | 28/05/2020 | 11:30 | 1:00 | Atelier | Risques [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-05-28%20-%20Risques.md) |
 | 19 | 03/06/2020 | 16:00 | 1:00 | Atelier | IHM : structure des tâches [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-06-03%20-%20Structure%20IHM.md) |
 | 20 | 08/06/2020 | 08:30 | 1:00 | Weekly | MAJ planning |
-| 21 | 10/06/2020 | 13:30 | 1:30 | Atelier | Charte graphique |
+| 21 | 10/06/2020 | 13:30 | 1:30 | Atelier | Charte graphique [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-06-10%20-%20CharteGraphique.md) |
 | 22 | 11/06/2020 | 08:30 | 4:30 | Cours DEV| [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-06-11%20Cours%20DEV.md) |
 | 23 | 10/09/2020 | 08:45 | 2:00 | Cours IHM | Test prototype [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-09-10%20Cours%20IHM.md) |
 | 24 | 18/09/2020 | 10:00 | 1:10 | Point hebdo | Avancement du projet [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-09-18%20-%20Weekly.md) |
