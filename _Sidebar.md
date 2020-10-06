@@ -40,6 +40,7 @@
 		* [Historique partie](https://github.com/myclouet/DevMultiSupport/wiki/Historique-partie)
 		* [Règles du jeu](https://github.com/myclouet/DevMultiSupport/wiki/Page-r%C3%A8gles-du-jeu)
 		* [Footer](https://github.com/myclouet/DevMultiSupport/wiki/Composant-footer)
+		* [Bande son](https://github.com/myclouet/DevMultiSupport/wiki/Bande-son)
 	* [EVALUATION](https://github.com/myclouet/DevMultiSupport/wiki/Evaluation)
 		* [Tests utilisateur](https://github.com/myclouet/DevMultiSupport/wiki/Tests-utilisateur)
 		* [Soutenance](https://github.com/myclouet/DevMultiSupport/wiki/Soutenance)
