@@ -16,7 +16,6 @@
 		* [Jalons et livrables](https://github.com/myclouet/DevMultiSupport/wiki/Jalons-et-livrables)
 		* [Interviews](https://github.com/myclouet/DevMultiSupport/wiki/Interviews) 
 	* [CONCEPTION](https://github.com/myclouet/DevMultiSupport/wiki/Conception)
-		* [Navigation](https://github.com/myclouet/DevMultiSupport/wiki/Arborescence-de-navigation)
 		* [Cas d'utilisation](https://github.com/myclouet/DevMultiSupport/wiki/Cas-d'utilisation)
 		* [Combats](https://github.com/myclouet/DevMultiSupport/wiki/Combats)
 		* [Composants Ionic](https://github.com/myclouet/DevMultiSupport/wiki/Composants-Ionic)
