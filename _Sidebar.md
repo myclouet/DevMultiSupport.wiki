@@ -33,7 +33,6 @@
 		* [Charte graphique](https://github.com/myclouet/DevMultiSupport/wiki/Charte-graphique)
 		* [Bibliothèque d'histoires](https://github.com/myclouet/DevMultiSupport/wiki/Biblioth%C3%A8que-d'histoires)
 	* [DEVELOPPEMENT](https://github.com/myclouet/DevMultiSupport/wiki/Developpement)
-		* [Page d'accueil](https://github.com/myclouet/DevMultiSupport/wiki/Page-Ionic-accueil)
 		* [Comp. character](https://github.com/myclouet/DevMultiSupport/wiki/Composant-character)
 		* [Page inventaire](https://github.com/myclouet/DevMultiSupport/wiki/Modale-inventaire)
 		* [Page scene](https://github.com/myclouet/DevMultiSupport/wiki/Page-Ionic-scene)
