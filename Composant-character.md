@@ -1,4 +1,2 @@
 ### Tâche gérée par :
-* 
-* 
-***
+* Boris
