@@ -17,7 +17,6 @@
 		* [Interviews](https://github.com/myclouet/DevMultiSupport/wiki/Interviews) 
 	* [CONCEPTION](https://github.com/myclouet/DevMultiSupport/wiki/Conception)
 		* [Cas d'utilisation](https://github.com/myclouet/DevMultiSupport/wiki/Cas-d'utilisation)
-		* [Combats](https://github.com/myclouet/DevMultiSupport/wiki/Combats)
 		* [Composants Ionic](https://github.com/myclouet/DevMultiSupport/wiki/Composants-Ionic)
 		* [Convention de nommage](https://github.com/myclouet/DevMultiSupport/wiki/Conventions-de-nommage)
 		* [Entités](https://github.com/myclouet/DevMultiSupport/wiki/Entités)
