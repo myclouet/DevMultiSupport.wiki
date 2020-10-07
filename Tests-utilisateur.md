@@ -25,4 +25,4 @@ Nous constatons que le temps de lecture entre les enfants et les adultes sont di
 Revoir la façon dont les tests sont fait afin d'avoir plus de points de comparaison en découpant chaque phase (voir lorsqu'un test utilisateur est fait avec testapic). On va demander en étape une de cliquer sur un bouton sans le montrer physiquement et laisser l'utilisateur le chercher. demander à l'utilisateur page par page comment trouve-t-il l'interface ou commenter rapidement ce qu'il aime / n'aime pas sur cette partie
 
 **Hervé**
-Différencier les gamers habituels dans l'évaluation des non gamers, car leur façon de jouer est peut-être plus intuitive et ils ont moins besoin de consignes ou autres.
+Différencier les gamers habituels dans l'évaluation, des non gamers, car leur façon de jouer est peut-être plus intuitive et ils ont moins besoin de consignes ou autres, ou ne verront pas certains manques.
