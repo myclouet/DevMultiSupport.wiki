@@ -27,3 +27,5 @@ Les tests sont concluants mais leurs objets restent flou.
 
 1. Préciser les scénarios afin de faire tester une partie du programme très déterminée.
 2. Utiliser les questionnaires sous forme d'avant/après afin de déterminer l'impact positif ou négatif d'un changement.
+
+**Elodie** Nous aurions pu diminuer le nombre de lignes à lire pour éviter l'ennui. Les personnes testées utilisent une appli pour jouer et pas tant pour lire. éventuellement suggérer un mode adulte avec plus de lecture et un mode enfant avec du texte allégé , ainsi créer un test pour chaque population et nous devrions avoir des résultats de test plus cohérents. 
