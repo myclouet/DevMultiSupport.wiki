@@ -35,3 +35,6 @@ Les tests sont concluants mais leurs objets restent flou.
 **Dhareshsaw**
 Il aurait été souhaitable de comparer les résultats des tests utilisateurs avec et sans certaines fonctionnalités.
 Cela aurait permis d'évaluer la pertinence de l'implémentation d'une fonctionnalité.
+
+**Noemie**
+Nous constatons que le temps de lecture entre les enfants et les adultes sont différents d'ou l'utilité de la lecture du texte pour un enfant, ou de couper le son pour un adulte**
