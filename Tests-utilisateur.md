@@ -16,7 +16,7 @@
 
 ***
 **Noemie**
-Nous constatons que le temps de lecture entre les enfants et les adultes sont différents d'ou l'uitiliter de la lecture du texte pour un enfant, ou de couper le son pour un adulte**
+Nous constatons que le temps de lecture entre les enfants et les adultes sont différents d'ou l’utilité de la lecture du texte pour un enfant, ou de couper le son pour un adulte**
 ### Retour d'expérience 
 
 **Johann** : difficile de comparer les données des scénarios 1 et 2 car nous n'avons pas mentionné le numéro du scénario dans les tests soumis. Il aurait également fallu répartir en amont une population responsable du scénario 1 et une autre du scénario 2.
