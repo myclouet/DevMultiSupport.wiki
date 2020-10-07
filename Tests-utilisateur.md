@@ -61,3 +61,6 @@ Nous constatons que le temps de lecture entre les enfants et les adultes sont di
 **Anabelle**
 Il faudrait peut être mieux répartir les scènes de combats pour ne pas se retrouver avec plusieurs combats d'affilé.
 Une autre idée d'évolution qui ne ressort pas forcément des tests ... avoir le choix de plusieurs langues.
+
+**Paula**
+Il aurait été souhaitable d'avoir une grille moins détaillée. Une idée aussi aurait été celle de poser des questions fermées. Cela aurait  permis d'avoir une réponse bien tranchée.
