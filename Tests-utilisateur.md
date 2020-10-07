@@ -67,3 +67,6 @@ Il aurait été souhaitable d'avoir une grille moins détaillée. Une idée auss
 
 **Raphaël**
 Ayant constaté à l'utilisation de l'appli et aux traitement des données que les adultes étaient moins immergés dans l'histoire, contrairement aux enfants qui lisaient plus le contenu, il faudrait peut-être adapter la présentation du contenu, pour les adultes ressemblant peut-être plus à un véritable livre, se conformant plus au modèle liseuse; mais il faudra pour cela développer une autre version en parallèle qui  demanderait dès le début l'âge du joueur et ainsi basculer sur la version correspondante
+
+**Yvan**
+Il faudrait à mon avis soumettre les tests après que l’application ait atteint un minimum de développement , c’est-à-dire un fonctionnement global correct pour éviter d’avoir des résultats trop impactés par un nombre trop important de bugs.
