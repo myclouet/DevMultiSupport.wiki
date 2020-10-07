@@ -14,15 +14,6 @@
 ▶️ [Test version pour adulte](https://forms.gle/RmEjvPNci9KbTohj7)  
 ▶️ [Test version pour enfant](https://forms.gle/ZLKSofvCQkTqqhQE7)
 
-***
-
-### Retour d'expérience 
-
-**Johann** : difficile de comparer les données des scénarios 1 et 2 car nous n'avons pas mentionné le numéro du scénario dans les tests soumis. Il aurait également fallu répartir en amont une population responsable du scénario 1 et une autre du scénario 2.
-
-**Boris**
-Revoir la façon dont les tests sont fait afin d'avoir plus de points de comparaison en découpant chaque phase (voir lorsqu'un test utilisateur est fait avec testapic). On va demander en étape une de cliquer sur un bouton sans le montrer physiquement et laisser l'utilisateur le chercher. demander à l'utilisateur page par page comment trouve-t-il l'interface ou commenter rapidement ce qu'il aime / n'aime pas sur cette partie
-
 
 Mathias
 
@@ -48,7 +39,7 @@ Cela aurait permis d'évaluer la pertinence de l'implémentation d'une fonctionn
 **Noemie**
 Nous constatons que le temps de lecture entre les enfants et les adultes sont différents d'ou l'utilité de la lecture du texte pour un enfant, ou de couper le son pour un adulte**
 
-**Hervé** Différencier les gamers habituels dans l'évaluation, des non gamers, car leur façon de jouer est peut-être plus intuitive et ils ont moins besoin de consignes ou autres.
+**Hervé** Différencier les gamers habituels dans l'évaluation, des non gamers, car leur façon de jouer est peut-être plus intuitive et ils ont moins besoin de consignes ou autres et passent moins de temps sur les scènes.
 
 **Anabelle**
 Il faudrait peut être mieux répartir les scènes de combats pour ne pas se retrouver avec plusieurs combats d'affilé.
