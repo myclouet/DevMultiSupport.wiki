@@ -19,7 +19,7 @@ A chacun de se positionner dans la liste ci-dessous.
 07. Thierry
 08. Mathias
 09. Vanessa
-10. 
+10. Boris
 11. 
 12. 
 13. 
