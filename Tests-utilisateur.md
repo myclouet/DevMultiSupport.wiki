@@ -38,3 +38,5 @@ Cela aurait permis d'évaluer la pertinence de l'implémentation d'une fonctionn
 
 **Noemie**
 Nous constatons que le temps de lecture entre les enfants et les adultes sont différents d'ou l'utilité de la lecture du texte pour un enfant, ou de couper le son pour un adulte**
+
+**Hervé** Différencier les gamers habituels dans l'évaluation, des non gamers, car leur façon de jouer est peut-être plus intuitive et ils ont moins besoin de consignes ou autres.
