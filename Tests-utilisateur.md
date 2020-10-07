@@ -16,6 +16,7 @@
 
 ***
 **Noemie**
+**JC**
 Nous constatons que le temps de lecture entre les enfants et les adultes sont différents d'ou l'uitiliter de la lecture du texte pour un enfant, ou de couper le son pour un adulte**
 ### Retour d'expérience 
 
