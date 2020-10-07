@@ -59,7 +59,7 @@ Nous constatons que le temps de lecture entre les enfants et les adultes est tr�
 **Hervé** Différencier les gamers habituels dans l'évaluation, des non gamers, car leur façon de jouer est peut-être plus intuitive et ils ont moins besoin de consignes ou autres et passent moins de temps sur les scènes.
 
 **Anabelle**
-Il faudrait peut être mieux répartir les scènes de combats pour ne pas se retrouver avec plusieurs combats d'affilé.
+Il faudrait peut être mieux répartir les scènes de combats pour ne pas se retrouver avec plusieurs combats d'affilé et proposer plusieurs niveaux de difficulté.
 Une autre idée d'évolution qui ne ressort pas forcément des tests ... avoir le choix de plusieurs langues.
 
 **Paula**
