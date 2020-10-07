@@ -63,7 +63,7 @@ Une autre idée d'évolution qui ne ressort pas forcément des tests ... avoir l
 **Paula**
 Il aurait été souhaitable d'avoir une grille moins détaillée. Une idée aussi aurait été celle de poser des questions fermées. Cela aurait  permis d'avoir une réponse bien tranchée.
 
-**JC** Récolter les données de victoire et perte pour connaitre et déterminer l’équilibrage du jeuRecréer les sensations de lecture d’un vrai livre soit par un système de slide… Simplifier la lecture pour les enfants…
+**JC** Récolter les données de victoire et perte pour connaitre et déterminer l’équilibrage du jeu Recréer les sensations de lecture d’un vrai livre par un système de slide… Simplifier la lecture pour les enfants…
 
 **Raphaël**
 Ayant constaté à l'utilisation de l'appli et aux traitement des données que les adultes étaient moins immergés dans l'histoire, contrairement aux enfants qui lisaient plus le contenu, il faudrait peut-être adapter la présentation du contenu, pour les adultes ressemblant peut-être plus à un véritable livre, se conformant plus au modèle liseuse; mais il faudra pour cela développer une autre version en parallèle qui  demanderait dès le début l'âge du joueur et ainsi basculer sur la version correspondante
