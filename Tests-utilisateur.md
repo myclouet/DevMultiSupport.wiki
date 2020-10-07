@@ -14,5 +14,11 @@
 ▶️ [Test version pour adulte](https://forms.gle/RmEjvPNci9KbTohj7)  
 ▶️ [Test version pour enfant](https://forms.gle/ZLKSofvCQkTqqhQE7)
 
+***
+
+### Retour d'expérience 
+
+**Johann** : difficile de comparer les données des scénarios 1 et 2 car nous n'avons pas mentionné le numéro du scénario dans les tests soumis. Il aurait également fallu répartir en amont une population responsable du scénario 1 et une autre du scénario 2.
+
 **Boris**
 Revoir la façon dont les tests sont fait afin d'avoir plus de points de comparaison en découpant chaque phase (voir lorsqu'un test utilisateur est fait avec testapic). On va demander en étape une de cliquer sur un bouton sans le montrer physiquement et laisser l'utilisateur le chercher. demander à l'utilisateur page par page comment trouve-t-il l'interface ou commenter rapidement ce qu'il aime / n'aime pas sur cette partie
