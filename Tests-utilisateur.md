@@ -70,3 +70,6 @@ Ayant constaté à l'utilisation de l'appli et aux traitement des données que l
 
 **Yvan**
 Il faudrait à mon avis soumettre les tests après que l’application ait atteint un minimum de développement , c’est-à-dire un fonctionnement global correct pour éviter d’avoir des résultats trop impactés par un nombre trop important de bugs.
+
+**Thierry**
+Les tests auraient été plus pertinents en imposant des jalons précis de sondage, tel que la réactivité du joueur, son comportement par rapport au footer, aux scènes de combat…  Avec des données non cadrées, la comparaison est faussée. L’observation des préférences utilisateur autour de l’audio et de la lecture pourrait augmenter l’UX.
