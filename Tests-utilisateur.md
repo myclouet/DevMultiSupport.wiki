@@ -14,16 +14,16 @@
 ▶️ [Test version pour adulte](https://forms.gle/RmEjvPNci9KbTohj7)  
 ▶️ [Test version pour enfant](https://forms.gle/ZLKSofvCQkTqqhQE7)
 
-***
-**Noemie**
-**JC**
-Nous constatons que le temps de lecture entre les enfants et les adultes sont différents d'ou l'uitiliter de la lecture du texte pour un enfant, ou de couper le son pour un adulte**
-### Retour d'expérience 
 
-**Johann** : difficile de comparer les données des scénarios 1 et 2 car nous n'avons pas mentionné le numéro du scénario dans les tests soumis. Il aurait également fallu répartir en amont une population responsable du scénario 1 et une autre du scénario 2.
+Mathias
 
-**Boris**
-Revoir la façon dont les tests sont fait afin d'avoir plus de points de comparaison en découpant chaque phase (voir lorsqu'un test utilisateur est fait avec testapic). On va demander en étape une de cliquer sur un bouton sans le montrer physiquement et laisser l'utilisateur le chercher. demander à l'utilisateur page par page comment trouve-t-il l'interface ou commenter rapidement ce qu'il aime / n'aime pas sur cette partie
+-les tests d'utilisabilité sont tous les deux valables.
+-le test d'homogénéité est concluant.
+-la comparaison entre résultats adultes et enfants basée sur le temps d'utilisation d'une page est cependant peu concluant.
 
-**Hervé**
-Différencier les gamers habituels dans l'évaluation, des non gamers, car leur façon de jouer est peut-être plus intuitive et ils ont moins besoin de consignes ou autres.
+Les tests sont concluants mais leurs objets restent flou.
+
+2 idées:
+
+1. Préciser les scénarios afin de faire tester une partie du programme très déterminée.
+2. Utiliser les questionnaires sous forme d'avant/après afin de déterminer l'impact positif ou négatif d'un changement.
