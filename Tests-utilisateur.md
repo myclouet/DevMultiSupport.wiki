@@ -31,3 +31,7 @@ Les tests sont concluants mais leurs objets restent flou.
 **Elodie** Nous aurions pu diminuer le nombre de lignes à lire pour éviter l'ennui. Les personnes testées utilisent une appli pour jouer et pas tant pour lire. éventuellement suggérer un mode adulte avec plus de lecture et un mode enfant avec du texte allégé , ainsi créer un test pour chaque population et nous devrions avoir des résultats de test plus cohérents. 
 
 **Boris** Revoir la façon dont les tests sont fait afin d'avoir plus de points de comparaison en découpant chaque phase (voir lorsqu'un test utilisateur est fait avec testapic). On va demander en étape une de cliquer sur un bouton sans le montrer physiquement et laisser l'utilisateur le chercher. demander à l'utilisateur page par page comment trouve-t-il l'interface ou commenter rapidement ce qu'il aime / n'aime pas sur cette partie
+
+**Dhareshsaw**
+Il aurait été souhaitable de comparer les résultats des tests utilisateurs avec et sans certaines fonctionnalités.
+Cela aurait permis d'évaluer la pertinence de l'implémentation d'une fonctionnalité.
