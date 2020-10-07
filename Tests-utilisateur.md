@@ -62,3 +62,5 @@ Une autre idée d'évolution qui ne ressort pas forcément des tests ... avoir l
 
 **Paula**
 Il aurait été souhaitable d'avoir une grille moins détaillée. Une idée aussi aurait été celle de poser des questions fermées. Cela aurait  permis d'avoir une réponse bien tranchée.
+
+**JC** Recréer les sensations de lecture d’un vrai livre soit par un système de slide… Simplifier la lecture pour les enfants…
