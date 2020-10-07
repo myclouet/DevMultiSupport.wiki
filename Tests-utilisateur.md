@@ -34,7 +34,7 @@
 **Johann** : difficile de comparer les données des scénarios 1 et 2 car nous n'avons pas mentionné le numéro du scénario dans les tests soumis. Il aurait également fallu répartir en amont une population responsable du scénario 1 et une autre du scénario 2.
 
 **Boris**
-Revoir la façon dont les tests sont fait afin d'avoir plus de points de comparaison en découpant chaque phase (voir lorsqu'un test utilisateur est fait avec testapic). On va demander en étape une de cliquer sur un bouton sans le montrer physiquement et laisser l'utilisateur le chercher. demander à l'utilisateur page par page comment trouve-t-il l'interface ou commenter rapidement ce qu'il aime / n'aime pas sur cette partie
+Revoir la façon dont les tests sont fait afin d'avoir plus de points de comparaison en découpant chaque phase (voir lorsqu'un test utilisateur est fait avec testapic). On va demander à une étape donnée de cliquer sur un bouton sans le montrer physiquement par exemple et laisser l'utilisateur le chercher puis noter la facilité à trouver le bouton. demander à l'utilisateur page par page comment trouve-t-il l'interface ou commenter rapidement ce qu'il aime / n'aime pas sur cette partie.
 
 **Mathias**
 -les tests d'utilisabilité sont tous les deux valables.
@@ -45,9 +45,7 @@ Les tests sont concluants mais leurs objets restent flou.
 1. Préciser les scénarios afin de faire tester une partie du programme très déterminée.
 2. Utiliser les questionnaires sous forme d'avant/après afin de déterminer l'impact positif ou négatif d'un changement.
 
-**Elodie** Nous aurions pu diminuer le nombre de lignes à lire pour éviter l'ennui. Les personnes testées utilisent une appli pour jouer et pas tant pour lire. éventuellement suggérer un mode adulte avec plus de lecture et un mode enfant avec du texte allégé , ainsi créer un test pour chaque population et nous devrions avoir des résultats de test plus cohérents. 
-
-**Boris** Revoir la façon dont les tests sont fait afin d'avoir plus de points de comparaison en découpant chaque phase (voir lorsqu'un test utilisateur est fait avec testapic). On va demander en étape une de cliquer sur un bouton sans le montrer physiquement et laisser l'utilisateur le chercher. demander à l'utilisateur page par page comment trouve-t-il l'interface ou commenter rapidement ce qu'il aime / n'aime pas sur cette partie
+**Elodie** Nous aurions pu diminuer le nombre de lignes à lire pour éviter l'ennui. Les personnes testées utilisent une appli pour jouer et pas tant pour lire. éventuellement suggérer un mode adulte avec plus de lecture et un mode enfant avec du texte allégé , ainsi créer un test pour chaque population et nous devrions avoir des résultats de test plus cohérents.
 
 **Dhareshsaw**
 Il aurait été souhaitable de comparer les résultats des tests utilisateurs avec et sans certaines fonctionnalités.
@@ -59,7 +57,7 @@ Nous constatons que le temps de lecture entre les enfants et les adultes est tr�
 **Hervé** Différencier les gamers habituels dans l'évaluation, des non gamers, car leur façon de jouer est peut-être plus intuitive et ils ont moins besoin de consignes ou autres et passent moins de temps sur les scènes.
 
 **Anabelle**
-Il faudrait peut être mieux répartir les scènes de combats pour ne pas se retrouver avec plusieurs combats d'affilé et proposer plusieurs niveaux de difficulté.
+Il faudrait peut être mieux répartir les scènes de combats pour ne pas se retrouver avec plusieurs combats d'affilé.
 Une autre idée d'évolution qui ne ressort pas forcément des tests ... avoir le choix de plusieurs langues.
 
 **Paula**
