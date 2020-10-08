@@ -57,8 +57,7 @@ Nous constatons que le temps de lecture entre les enfants et les adultes est tr�
 **Hervé** Différencier les gamers habituels dans l'évaluation, des non gamers, car leur façon de jouer est peut-être plus intuitive et ils ont moins besoin de consignes ou autres et passent moins de temps sur les scènes, ce qui peut faire varier les résultats des tests.
 
 **Anabelle**
-Il faudrait peut être mieux répartir les scènes de combats pour ne pas se retrouver avec plusieurs combats d'affilé.
-Une autre idée d'évolution qui ne ressort pas forcément des tests ... avoir le choix de plusieurs langues.
+Faire des tests à différentes étapes clés du développement pour voir l'évolution des courbes au fur et à mesure de l'état d'avancement avec un panel fixe qui participerait à tous les tests et un panel nouveau pour chaque test.
 
 **Paula**
 Il aurait été souhaitable d'avoir une grille moins détaillée. Une idée aussi aurait été celle de poser des questions fermées. Cela aurait  permis d'avoir une réponse bien tranchée.
