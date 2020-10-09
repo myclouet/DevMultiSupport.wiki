@@ -8,8 +8,10 @@ Nous avons tout d'abord travaillé à l'adaptation du **diagramme de classes** :
 Les ajouts sont identifiés en rouge.
 Nous en avons profité pour ajouter les entités nécessaires à l'implémentation réelle du **leaderboard**, exercice qui nous avait été suggéré précédemment.
 
-Ensuite, il nous a paru important de proposer une **maquette graphique** de l'interface où l'utilisateur choisit son histoire. Le choix technique retenu est une page modale lancée après appui du bouton "nouvelle partie" :
+Ensuite, il nous a paru important de proposer une **maquette graphique** de l'interface où l'utilisateur choisit son histoire. Le choix technique retenu est une page modale lancée après appui du bouton "nouvelle partie".  
+Une première version (ci-dessous à gauche) n'a pas rencontré de succès. Une version plus _engageante_ a alors été proposée :
 
+![Mockup bibliothèque d'histoires](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/IHM/Mockup%204.0.jpg)
 ![Mockup bibliothèque d'histoires](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/IHM/Mockup%204.jpg)
 
 Nous aurions pu conserver Dhareshsaw l'escargot comme unique héros. Mais ses aventures n'auraient pas pu échapper à court terme à une certaine répétitivité. La solution retenue est plus ambitieuse puisqu'elle reprend les 14 personnages du jeu et leur permet de devenir le héros du jeu à leur tour. Selon les besoins, le nombre de héros peut-être augmenté par la suite.
