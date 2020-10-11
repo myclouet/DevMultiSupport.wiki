@@ -22,8 +22,8 @@ A chacun de se positionner dans la liste ci-dessous.
 10. Boris
 11. 
 12. 
-13. 
-14. 
+13. Dhareshsaw
+14. Paula
 15. Johann
 
 
