@@ -20,8 +20,8 @@ A chacun de se positionner dans la liste ci-dessous.
 08. Mathias
 09. Vanessa
 10. Boris
-11. 
-12. 
+11. Raphaël
+12. No & me
 13. Dhareshsaw
 14. Paula
 15. Johann
