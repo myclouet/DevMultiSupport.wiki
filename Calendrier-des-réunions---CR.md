@@ -30,3 +30,5 @@
 | 28 | 28/09/2020 | 10:00 | 5:00 | Atelier | Enregistrement voix off [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-09-28%20-%20Rec%20voix%20off.md) |
 | 29 | 05/10/2020 | 12:00 | 1:00 | Weekly | Point d'avancement [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-10-05%20-%20Weekly.md) |
 | 30 | 05/10/2020 | 13:00 | 0:45 | Atelier | IHM : bibliothèques histoires [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-10-05%20-%20Atelier%20histoires.md) |
+| 31 | 07/10/2020 | 13:00 | 4:30 | Cours IHM | Conception bibliothèque d'histoires [:page_facing_up:](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/compte-rendus/2020-10-07%20-%20IHM.md) |
+| 32 | ??/10/2020 | 11:00 | 1:00 | Weekly | Dernière weekly [:page_facing_up:]() |
