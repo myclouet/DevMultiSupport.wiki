@@ -35,3 +35,6 @@ Par souci d'uniformité, Komika étant une police sans sérif, les autres police
 ![](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/IHM/Photoshop%20mockups.jpg)
 
 :mag: [Agrandir](https://github.com/myclouet/DevMultiSupport/raw/develop/documents/IHM/Photoshop%20mockups.jpg)
+
+***
+:arrow_forward: [Tous les éléments de design pour l'application et les maquettes](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/Design.zip).
