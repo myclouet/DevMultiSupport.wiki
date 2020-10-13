@@ -1,1 +1,3 @@
-Gantt final
+![](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/Gantt%20final%20avec%20%C3%A9quipes.jpg)
+
+:arrow_forward: [Vue élargie](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/Gantt%20final%20avec%20%C3%A9quipes.jpg)
