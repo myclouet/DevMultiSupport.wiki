@@ -41,4 +41,5 @@
 		* [Bande son](https://github.com/myclouet/DevMultiSupport/wiki/Bande-son)
 	* [EVALUATION](https://github.com/myclouet/DevMultiSupport/wiki/Evaluation)
 		* [Tests utilisateur](https://github.com/myclouet/DevMultiSupport/wiki/Tests-utilisateur)
+		* [Gantt final](https://github.com/myclouet/DevMultiSupport/wiki/Gantt-final)
 		* [Soutenance](https://github.com/myclouet/DevMultiSupport/wiki/Soutenance)
