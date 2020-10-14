@@ -14,8 +14,8 @@ Une première version (ci-dessous à gauche) n'a pas rencontré de succès. Deux
 
 ![Mockup bibliothèque d'histoires](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/IHM/Mockup%204.0.jpg)
 ![Mockup bibliothèque d'histoires](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/IHM/Mockup%204.jpg)
-![Mockup bibliothèque d'histoires alternatif] (https://github.com/myclouet/DevMultiSupport/blob/develop/documents/IHM/Mockup%20bibli%20d'histoires%20alternative.png)
-![Mockup bibliothèque d'histoires alternatif débloquage](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/IHM/Mockup%20bibli%20d'histoires%20alternative%20unlock.png)
+![Mockup bibliothèque alt](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/IHM/Mockup%20bibli%20d'histoires%20alternative.png)
+![Mockup bibliothèque alt2](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/IHM/Mockup%20bibli%20d'histoires%20alternative%20unlock.png)
 
 Nous aurions pu conserver Dhareshsaw l'escargot comme unique héros. Mais ses aventures n'auraient pas pu échapper à court terme à une certaine répétitivité. La solution retenue est plus ambitieuse puisqu'elle reprend les 14 personnages du jeu et leur permet de devenir le héros du jeu à leur tour. Selon les besoins, le nombre de héros peut-être augmenté par la suite.
 
