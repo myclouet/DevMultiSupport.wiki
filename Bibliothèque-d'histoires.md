@@ -14,6 +14,8 @@ Une première version (ci-dessous à gauche) n'a pas rencontré de succès. Deux
 
 ![Mockup bibliothèque d'histoires](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/IHM/Mockup%204.0.jpg)
 ![Mockup bibliothèque d'histoires](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/IHM/Mockup%204.jpg)
+
+Plus tard, l'exercice a été complété par la demande d'une maquette alternative (ci-dessous à gauche) ainsi qu'une dernière maquette illustrant le déverrouillage d'une histoire :  
 ![Mockup bibliothèque alt](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/IHM/Mockup%20bibli%20d'histoires%20alternative.png)
 ![Mockup bibliothèque alt2](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/IHM/Mockup%20bibli%20d'histoires%20alternative%20unlock.png)
 
