@@ -28,3 +28,5 @@ A chacun de se positionner dans la liste ci-dessous.
 
 ***
 :arrow_forward: [Template Powerpoint](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/Trees%20Growing%20Finance%20Chart%20PowerPoint%20Template.pptx) pour le document qui sera projeté.
+
+:arrow_forward: [Aperçu de la soutenance](https://github.com/myclouet/DevMultiSupport/blob/develop/documents/Soutenance%20Dhareshsaw%20l'escargot%20-%20Brouillon.pdf)
