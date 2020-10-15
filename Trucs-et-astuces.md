@@ -31,7 +31,7 @@ Afin que les commentaires soient pris en compte dans la documentation , chaque c
   /** mon commentaire */
 ```
 
-Pour que les modification soient effectives, il faut taper la commande suivante: 
+Pour que les modifications soient effectives, il faut taper la commande suivante: 
 
 ```
   npm run compodoc
