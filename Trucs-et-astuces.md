@@ -22,3 +22,17 @@ Pour éviter cette erreur, il suffit de passer en paramètre dans la méthode qu
     return await modal.present();
 }
 ```
+
+# GÉNÉRER LA DOCUMENTATION
+
+Une documentation de l'application est disponible en cliquant sur le fichier "index.html" dans le répertoire "documentation".
+Afin que les commentaires soient pris en compte dans la documentation , chaque commentaire doit être entouré comme suit:  
+```
+  /** mon commentaire */
+```
+
+Pour que les modification soient effectives, il faut taper la commande suivante: 
+
+```
+  npm run compodoc
+```
