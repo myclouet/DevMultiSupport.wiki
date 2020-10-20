@@ -43,3 +43,4 @@
 		* [Tests utilisateur](https://github.com/myclouet/DevMultiSupport/wiki/Tests-utilisateur)
 		* [Gantt final](https://github.com/myclouet/DevMultiSupport/wiki/Gantt-final)
 		* [Soutenance](https://github.com/myclouet/DevMultiSupport/wiki/Soutenance)
+	* [CLOTURE](https://github.com/myclouet/DevMultiSupport/wiki/CLOTURE)
